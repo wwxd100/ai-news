@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 周报 · 2026-W48（11 月 23–29 日）</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-W48.html" lang="zh-CN" aria-current="page">中文</a><a href="../en/weekly/2026-W48.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 周报 · 2026-W48（11 月 23–29 日）\n\n[中文（当前）](2026-W48.md) · [English](../en/weekly/2026-W48.md)\n\n- **编制日期：** 2026-11-30；依据[本周日报](../INDEX.md)及各期原始信源。27 日和 28 日为迟到整理，24 日与 26 日含明确标注的补录；按原始发布日期识别趋势，不将补录视作当日首发。\n- **覆盖边界：** 29 日为无重大更新短报；本周并非全行业发布总量统计。\n\n## 一周关键结论\n\n1. **科学 Agent 的进展需要“结果”和“研究过程”两条验证链。** [Lean 形式化与独立核查](../daily/2026-11/2026-11-23.md)、[蛋白质结合和系外行星候选](../daily/2026-11/2026-11-25.md)提供不同层级的结果证据；[Ai2 科学家访谈](../daily/2026-11/2026-11-26.md)强调方法、权限、隐私和问责。它们不能互相替代。\n2. **具身世界模型从单一演示扩展到跨本体与 Agent 决策层，但真机泛化仍缺独立证据。** [WorldGPT、IRON、RoboRSI](../daily/2026-11/2026-11-26.md)分别是模型主张、机器人亮相和小样本真机任务，不等于可玩游戏世界模型。\n3. **Agent 安全正进入运行边界和可审计验证。** [Shirudo 与工具权限](../daily/2026-11/2026-11-24.md)、[Siren 沙箱评估与 Rust 迁移](../daily/2026-11/2026-11-26.md)分别涉及运行时批准、受控安全测试和影子生产流量；厂商测试条件必须保留。\n4. **任务成本比模型价格更接近产品决策。** [GPT‑6.2 额度更正、Nemotron Parse、AMD 本地推理面板](../daily/2026-11/2026-11-27.md)提示分别测订阅额度、文档准确率和长上下文吞吐。融资与效率主张也要分开核实。\n5. **多模态生成仍在优化完整流水线和底层表示。** [LTX‑2.5 Trainium3 实验与 KVAE‑3.0](../daily/2026-11/2026-11-28.md)提供代码或权重，但视频续写不能推断闭环控制，厂商画质比较尚待独立复测。\n\n```mermaid\nflowchart LR\n  A[\"论文、公告与工件\"] --> B[\"验证层级与真实任务\"]\n  B --> C[\"产品和内容选题\"]\n  D[\"外部复测及反证\"] --> B\n```\n\n## 趋势演变、限制与下一信号\n\n| 趋势 | 本周变化 | 限制与反证 | 下一周期信号 |\n| --- | --- | --- | --- |\n| T01/T07 科学与可靠性 | 数学形式化、蛋白质湿实验、HFE 重复评测和科学家访谈进入同一周的观察；[日报](../daily/2026-11/2026-11-25.md) | 形式化不等于完整学术评议；结合不等于药效；基准不等于业务可靠性 | 独立实验、可读阐释、真实流程故障率 |\n| T02/T05 具身与世界模型 | WorldGPT 跨本体主张、IRON 亮相、RoboRSI 真机任务；[日报](../daily/2026-11/2026-11-26.md) | 榜单由厂商报告；各真机任务仅 10 次；无可玩游戏交付 | 不同场景失败恢复、人工接管、玩家测试 |\n| T04/T07 Agent 运行 | Shirudo、Siren、Anthropic 迁移校验和多 Agent 教程；[日报](../daily/2026-11/2026-11-27.md) | 故意弱化沙箱的逃逸率不是现实事故率；Agent 数量不自动提高效率 | 外部复测、同预算完成率、权限审计 |\n| T03/T08 成本与资本 | 额度更正、推理面板、Zipher/Marlowe/Embo 融资；[日报](../daily/2026-11/2026-11-27.md) | 筹资不等于交付；订阅额度不是 API 单价；公开负载设备覆盖有限 | 客户账单、产能、单位任务成本 |\n| T02/T06 多模态生产 | LTX‑2.5 视频流水线及 KVAE‑3.0 权重；[日报](../daily/2026-11/2026-11-28.md) | 短视频续写不按动作条件生成；tokenizer 比较仍由团队自测 | 同条件成本、画质和长程一致性 |\n\n## 被纠正的判断与持续观察\n\n- **已纠正：** GPT‑6.2 上线初期订阅用量低计已被 OpenAI 员工公开承认；更正后的“更快到达额度”不能写成 API 涨价或模型退化。[日报](../daily/2026-11/2026-11-27.md)。\n- **未获证明：** “机器人世界模型或视频续写已交付可玩游戏世界”仍无本周证据；视频帧画质和机器人任务成功率都不能代替长期交互测试。\n- **待验证：** 科学成果的独立重复、Siren 外部测试、具身模型跨本体真机效果、Agent 同预算完成率、视频完整任务成本与资本实际投产。\n\n## 下一周期检验\n\n1. 对科学产物保留论文、数据、形式化工件和独立重复各自的状态。\n2. 在相同任务和预算下复测模型、Agent、机器人与视频流程，并记录失败和人工介入。\n3. 扫描真正可用的 AI 游戏及交互世界模型，而不把视频续写或机器人演示代替玩家证据。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Weekly Brief · 2026-W48 (November 23–29)</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../weekly/2026-W48.html" lang="zh-CN">中文</a><a href="2026-W48.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Weekly Brief · 2026-W48 (November 23–29)\n\n[English (current)](2026-W48.md) · [中文](../../weekly/2026-W48.md)\n\n- **Compiled:** November 30, 2026, using the [week's daily briefs](../INDEX.md) and their original sources. November 27 and 28 were compiled late; November 24 and 26 include explicitly marked catch-ups. Trends follow original publication dates rather than treating catch-ups as same-day launches.\n- **Coverage:** November 29 was a no-major-update short brief. This is not a count of every industry release.\n\n## Key conclusions\n\n1. **Science-agent progress needs separate evidence tracks for results and research process.** [Lean formalization and external checks](../daily/2026-11/2026-11-23.md), [protein binding and exoplanet candidates](../daily/2026-11/2026-11-25.md) provide different kinds of outcome evidence. [Ai2's scientist interviews](../daily/2026-11/2026-11-26.md) emphasize methods, permissions, privacy and accountability. One track cannot substitute for another.\n2. **Embodied world models expanded from single demonstrations toward cross-embodiment and agent decision layers, but independent robot generalization remains absent.** [WorldGPT, IRON and RoboRSI](../daily/2026-11/2026-11-26.md) are, respectively, a model claim, a robot debut and small physical-robot trials; none is a playable game-world model.\n3. **Agent safety is moving into runtime boundaries and auditable verification.** [Shirudo and tool permissions](../daily/2026-11/2026-11-24.md), [Siren and the Rust migration](../daily/2026-11/2026-11-26.md) concern runtime approval, controlled safety tests and shadow production traffic. Preserve vendor test conditions.\n4. **Complete-task cost is closer to product decisions than model sticker price.** [GPT‑6.2 allowance correction, Nemotron Parse and the AMD inference dashboard](../daily/2026-11/2026-11-27.md) call for separate measures of subscription allowance, document accuracy and long-context throughput. Financing and efficiency claims also need separate checks.\n5. **Multimodal generation is optimizing the whole pipeline and latent representation.** [LTX‑2.5 on Trainium3 and KVAE‑3.0](../daily/2026-11/2026-11-28.md) provide code or weights. Video continuation does not establish closed-loop control, and vendor quality comparisons need independent replication.\n\n```mermaid\nflowchart LR\n  A[\"Papers, announcements and artifacts\"] --> B[\"Evidence level and real tasks\"]\n  B --> C[\"Product and editorial planning\"]\n  D[\"External replication and counterevidence\"] --> B\n```\n\n## Trend changes, limits and next signals\n\n| Trend | Change this week | Limits and counterevidence | Next signal |\n| --- | --- | --- | --- |\n| T01/T07 Science and reliability | Formalized mathematics, protein wet-lab tests, HFE repetition tests and scientist interviews; [brief](../daily/2026-11/2026-11-25.md) | Formal checks do not complete scholarly review; binding is not therapeutic efficacy; benchmark performance is not business reliability | Independent experiments, readable explanations, actual workflow failure rates |\n| T02/T05 Embodied and world models | WorldGPT cross-embodiment claim, IRON debut, RoboRSI hardware tasks; [brief](../daily/2026-11/2026-11-26.md) | Vendor benchmark results; only ten attempts per robot task; no playable game delivery | Cross-scene recovery, human takeover, player tests |\n| T04/T07 Agent runtime | Shirudo, Siren, Anthropic migration verification and multi-agent tutorial; [brief](../daily/2026-11/2026-11-27.md) | Escape rates in weakened sandboxes are not incident rates; more agents do not automatically raise efficiency | External replication, equal-budget completion, permission audit |\n| T03/T08 Cost and capital | Allowance correction, inference dashboard, Zipher/Marlowe/Embo financing; [brief](../daily/2026-11/2026-11-27.md) | Funding is not delivery; subscription allowance is not API price; public workload covers few devices | Customer bills, capacity, cost per completed task |\n| T02/T06 Multimodal production | LTX‑2.5 video pipeline and KVAE‑3.0 weights; [brief](../daily/2026-11/2026-11-28.md) | Short continuation is not action-conditioned; tokenizer comparisons are team-run | Matched cost, quality and long-run consistency |\n\n## Corrected judgments and open questions\n\n- **Corrected:** An OpenAI employee acknowledged undercounted GPT‑6.2 subscription usage at launch. Reaching allowance limits sooner after correction is neither an API price rise nor model degradation. [Brief](../daily/2026-11/2026-11-27.md).\n- **Unproven:** This week's evidence does not show a robot world model or video continuation delivering a playable game world. Frame quality and robot task success do not substitute for sustained interaction tests.\n- **Open:** Independent replication of scientific results and Siren, cross-embodiment robot performance, equal-budget agent completion, full video-task cost and actual deployment of capital.\n\n## Next-cycle tests\n\n1. Keep papers, data, formal artifacts and independent replication statuses separate for science claims.\n2. Replicate models, agents, robots and video workflows on matched tasks and budgets, including failures and human intervention.\n3. Scan for genuinely accessible AI games and interactive world models without substituting video continuation or robot demos for player evidence.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
