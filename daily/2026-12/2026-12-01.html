@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-01</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-01.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-01.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 日报 · 2026-12-01\n\n[中文（当前）](2026-12-01.md) · [English](../../en/daily/2026-12/2026-12-01.md)\n\n- **采集截止：** 2026-12-01 11:00（北京时间）。本期主要收录 11 月 30 日发布、昨日 11:00 截止后可见的材料；原始页面仅标日期时不推断具体时刻。与[昨日短报](../2026-11/2026-11-30.md)去重。[索引](../../INDEX.md) · [11 月月报](../../monthly/2026-11.md)。\n- **筛选：** 5 条一手高信号材料；不足 20 条不以二次转述凑数。厂商性能和机构生态统计保留原主张边界。\n\n## 今日关键结论\n\n1. **模型发布节奏第一次成为公开的公司治理变量。** Anthropic CEO 声称把下一代模型预训练从 11 月推迟至少六周到 1 月，并提出新前沿模型用于提升后续模型前等待 14 天；这是公司声明与政策提案，尚非经外部审计的执行结果。\n2. **多模态检索比生成更接近可落地的素材工作流。** Mistral Clipstral 把图像、视频和多语文本映射到同一向量空间，权重与推理代码可获取；其领先分数仍是厂商评测。\n3. **开放研究与文档解析的交付物增多。** Ai2 Olmicro 开放五档模型、数据与训练状态；IBM Granite Docling V2 交付两档文档模型。真实业务准确率、部署成本与许可证仍须分别核对。\n4. **中国模型在 Hugging Face 的社区热度上升是平台内信号。** 该平台秋季报告称高赞模型多数来自中国团队，但点赞、衍生模型和下载量不能直接推导营收或独立性能排名。\n\n```mermaid\nflowchart LR\n  A[\"官方声明与开放工件\"] --> B[\"访问、许可与原始评测\"]\n  B --> C[\"同任务复测和产品选型\"]\n  D[\"平台热度与外部审计\"] --> C\n```\n\n## 高信号动态\n\n### 1. Anthropic 延后下一代模型预训练，并提出研发等待期\n\n- **发生了什么：** Dario Amodei 在 11 月 30 日文章中称，Anthropic 将下一代模型预训练从 11 月推迟至少六周至 1 月，以改善模型权重安全和对齐；还计划试行新前沿模型训练完成后的 14 天等待期，在此期间不用于提高后续模型能力。文中提出风险评估、测试审计、驻场评估员及研发限速等立法原则。\n- **为什么重要 / 视角：** 模型路线图可能受安全门槛影响；产品决策应把供应商交付时间与访问限制列入风险，内容选题可追踪“自愿承诺如何被核验”。\n- **原始信源：** [Amodei 原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)；[AP 对声明的报道](https://apnews.com/article/ef0593546fb705014b86591e35887f81)。**发布时间：** 2026-11-30；**信源类型：** CEO 一手文章、独立媒体报道。**交叉验证：** AP 核实其公开声明，实际延迟执行尚无独立审计。**可信度：** 声明高、执行状态待验证。**趋势：** 持续升温；区分政策提案与既成法律。\n\n### 2. Mistral 发布多模态嵌入模型 Clipstral\n\n- **发生了什么：** Mistral Multimodal Embed（Clipstral）约 1.24B 参数，将图像、16 帧视频片段及多语文本嵌入同一 1024 维空间；公司提供权重、推理代码和技术报告，标注 Apache 2.0 许可。37 项检索和分类基准的优势由公司报告。\n- **为什么重要 / 视角：** 产品决策可用统一索引测试跨语言素材检索、去重与审核；AI 游戏内容库可测角色、镜头与场景素材的召回。不要把检索模型当成视频生成或世界模型。\n- **原始信源：** [Mistral 发布说明](https://mistral.ai/news/mistral-multimodal-embed/)；[模型工件](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)。**发布时间：** 2026-11-30；**信源类型：** 厂商公告、模型仓库。**交叉验证：** 同一发布方材料，性能尚无独立复测。**可信度：** 交付高、性能比较待验证。**趋势：** 首次出现。\n\n### 3. Ai2 开放五档 Olmicro 研究模型\n\n- **发生了什么：** Ai2 发布 275M 至 2.7B 的五档混合架构基础模型，并开放中间检查点、训练数据、代码与评测；最大上下文长度为 64K。团队报告的问答和后训练数学结果属于自评。\n- **为什么重要 / 视角：** 产品与知识梳理可用完整训练材料研究小模型的效率、许可和可复现性；基础模型不等于即开即用的 Agent 产品。\n- **原始信源：** [Ai2 发布文章](https://huggingface.co/blog/allenai/olmicro)。**发布时间：** 2026-11-30；**信源类型：** 研究机构一手文章及可检查工件。**交叉验证：** 工件可检查，性能尚无独立复测。**可信度：** 交付高、效果待验证。**趋势：** 首次出现。\n\n### 4. IBM 发布 Granite Docling V2 文档理解模型\n\n- **发生了什么：** IBM Docling 团队发布 2B 与 500M 两档视觉语言模型，面向页面到结构化文档的转换，采用 DocLang 表示布局、表格与公式；标注 Apache 2.0。团队称 500M 档在单 GPU 上达到每秒 18.49 页，测试条件及十项基准成绩待外部复测。\n- **为什么重要 / 视角：** 产品决策可在真实合同、财报与知识库文件上测试结构保真、错误率、速度和每页成本，避免把厂商基准直接当业务效果。\n- **原始信源：** [IBM 团队发布文章](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)。**发布时间：** 2026-11-30；**信源类型：** 厂商一手文章、模型工件。**交叉验证：** 交付可检查，性能未经独立复测。**可信度：** 交付高、性能待验证。**趋势：** 首次出现。\n\n### 5. Hugging Face 发布秋季开放生态报告\n\n- **发生了什么：** Hugging Face 基于平台点赞、下载和衍生模型等指标称，中国团队模型已占其高赞开放模型的多数；Qwen3.8-27B 三个月内获近 1.9 万赞，并称 Qwen 衍生模型超过 17 万个。报告还指出机器人数据集与评测数据集增长。\n- **为什么重要 / 视角：** 投资观察和内容选题可把中国开放权重生态的社区采用作为线索；平台样本偏差和点赞指标限制了对收入、实际部署和模型能力的推断。\n- **原始信源：** [Hugging Face 原始报告](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)。**发布时间：** 2026-11-30；**信源类型：** 平台自有数据报告。**交叉验证：** 平台数据可部分公开复核，汇总口径与跨平台结论尚无独立验证。**可信度：** 平台内统计中高、外推低。**趋势：** 持续升温。\n\n## 下一轮观察\n\n- 同一素材库对 Clipstral 做多语检索与误召回测试；同一文档集复测 Docling 结构保真和每页成本。\n- 追踪 Anthropic 预训练排期与等待期是否公开审计；继续寻找真正可玩世界模型的长期玩家证据。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

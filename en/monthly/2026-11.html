@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Monthly Briefing · 2026-11</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../monthly/2026-11.html" lang="zh-CN">中文</a><a href="2026-11.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Monthly Briefing · 2026-11\n\n[English (current)](2026-11.md) · [中文](../../monthly/2026-11.md)\n\n- **Compiled:** December 1, 2026, from the [November daily briefs](../INDEX.md), [W45](../weekly/2026-W45.md), [W46](../weekly/2026-W46.md), [W47](../weekly/2026-W47.md), [W48](../weekly/2026-W48.md), and [today's catch-up of November 30 releases](../daily/2026-12/2026-12-01.md). November 1 has no separate daily brief; November 2 and several other dates include late catch-ups. Events are assigned by original publication date. Archive item counts cannot measure total industry output.\n\n## Key conclusions\n\n1. **Model competition shifted toward capability, usable access and complete-task cost together.** Early-month Mistral Large 4, Tencent Hy4 and Baidu releases differed in weight and license delivery. Mid-month GPT‑6.2 and Gemini 4 Carbon added access tiers. The late-month allowance correction shows that subscription cost and API price must be separated. [W45](../weekly/2026-W45.md) · [W46](../weekly/2026-W46.md) · [W48](../weekly/2026-W48.md).\n2. **World models and AI games gained actual access paths, while playability still needs sustained testing.** Cosmos 3 simulation checkpoints, limited Project Genie access and the Genie 4 API, research systems such as WorldRuler and FastFrames, and robot-oriented WorldGPT address different tasks. Video generation, real-robot trials, game agents and sustained playable worlds cannot share one maturity score. [W45](../weekly/2026-W45.md) · [W47](../weekly/2026-W47.md) · [W48](../weekly/2026-W48.md).\n3. **Agents moved from chat surfaces into files, tools, permissions and audit.** Claude Sheets, Gemini Tasks, Tool Retrieval, Shirudo and Siren span editable artifacts, execution, tool selection, runtime approval and safety tests. Matched-budget completion, permission revocation and failure-recovery data remain thin. [W46](../weekly/2026-W46.md) · [W47](../weekly/2026-W47.md) · [W48](../weekly/2026-W48.md).\n4. **Science and safety claims are entering layered verification.** The Riemann Hypothesis formalization and outside checks, protein wet-lab tests and exoplanet candidates require different evidence. GAO targeted testing and Anthropic's training-pacing statement are likewise external testing and a company commitment, respectively. [W47](../weekly/2026-W47.md) · [W48](../weekly/2026-W48.md) · [December 1 catch-up](../daily/2026-12/2026-12-01.md).\n5. **Open-weight and China–US ecosystem momentum require license and actual-deployment evidence.** Developers in both markets supplied weights, code, data or APIs with different degrees of openness. Hugging Face's fall report says China-based models dominate its most-liked list, but Hub popularity is neither profit nor cross-platform share. [W45](../weekly/2026-W45.md) · [December 1 catch-up](../daily/2026-12/2026-12-01.md).\n\n```mermaid\nflowchart LR\n  A[\"Model, agent and world-model delivery\"] --> B[\"Access, license, permissions\"]\n  B --> C[\"Complete tasks and sustained experience\"]\n  D[\"Independent replication and costs\"] --> C\n  C --> E[\"Product, editorial and investment monitoring\"]\n```\n\n## Trend evolution and key events\n\n| Theme | Verifiable November change | Limit or counterevidence | December signal |\n| --- | --- | --- | --- |\n| Foundation models and open weights | Mistral, Tencent, Baidu, OpenAI and Google added tiers and delivery modes; [W45](../weekly/2026-W45.md) · [W47](../weekly/2026-W47.md) | Preview, weights, API and commercial licenses differ; vendor benchmarks are not independent task results | Matched task quality, license, retry cost and availability |\n| World models and games | Cosmos 3, Project Genie/Genie 4 API, research models and embodied WorldGPT; [W45](../weekly/2026-W45.md) · [W48](../weekly/2026-W48.md) | An API does not guarantee long-term state; robot models are neither game-development tools nor finished games | Sustained player trials, control latency, scene coherence and recovery |\n| Agents and multimodal workflow | Claude, Gemini, Shirudo, Docling and Clipstral broaden editable, permissioned, asset and document workflows; [W46](../weekly/2026-W46.md) · [December 1 catch-up](../daily/2026-12/2026-12-01.md) | Retrieval does not generate video; sandbox escape rates are not real incident rates | Permission audit, asset recall, document errors and human intervention |\n| Science and safety | Formalized mathematics, wet-lab tests, GAO testing and Anthropic's training-pacing statement; [W47](../weekly/2026-W47.md) · [W48](../weekly/2026-W48.md) | Formal artifacts are not full scholarly consensus; binding is not efficacy; commitments are not audits | Independent replication, training status and third-party safety reviews |\n| Capital and infrastructure | Anthropic's IPO closed; compute and local-inference workloads were disclosed; [W47](../weekly/2026-W47.md) · [W48](../weekly/2026-W48.md) | Funding is not capacity, revenue or investment return; subscription allowance is not an API price rise | Deployment, customer bills, per-task cost and cash-flow disclosures |\n\n## Corrected judgments and open questions\n\n- **Status changed:** [Anthropic's IPO](../weekly/2026-W47.md) moved from an October S-1 filing to a November closing. It should no longer be described as merely proposed. Deployment of proceeds and returns remain unproven.\n- **Corrected:** Early GPT‑6.2 subscription usage was publicly acknowledged as undercounted and corrected. Reaching an allowance sooner is neither an API price increase nor model degradation. [W48](../weekly/2026-W48.md).\n- **Still unsupported:** Vendor world-model demonstrations, robot action prediction or short video continuation establish a sustainable AI game; science-agent benchmark scores establish real research output or commercial returns.\n- **Continue watching:** Actual execution of training-pacing claims; independent multilingual asset-retrieval and document-parsing tests; equal-budget agent completion; sustained world-model player experience; real-robot generalization.\n\n## Method limits\n\nThe month includes short editions and retrospective catch-ups, and November 1 has no separate daily brief. November 30 releases were caught up in the [December 1 brief](../daily/2026-12/2026-12-01.md) but keep their November source dates. This report summarizes verified archive material; it does not estimate China–US release shares, all industry activity or investment returns.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
