@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Brief · 2026-12-02</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-02.html" lang="zh-CN">中文</a><a href="2026-12-02.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Daily Brief · 2026-12-02\n\n[English (current)](2026-12-02.md) · [中文](../../../daily/2026-12/2026-12-02.md)\n\n- **Collection cutoff:** December 2, 2026, 11:00 Asia/Shanghai. This issue covers December 1 releases absent from the [previous brief](2026-12-01.md). Publication times are not inferred from date-only pages. [Index](../../INDEX.md) · [Trends](../../../TRACKERS.md).\n- **Selection:** Four verifiable primary-source developments. No new playable world-model or AI-gaming release met the same threshold; secondary retellings do not fill a 20-item quota.\n\n## Key conclusions\n\n1. **AWS is advancing both model supply and agent execution controls.** Ergo 1.0 is available through Bedrock with downloadable weights; Greenlight is currently a preview for pre-tool-call rule checks and human approval. Their delivery states differ.\n2. **A distribution change is not a new model launch.** OpenAI and AWS expanded Daybreak: GPT-6 Cyber has a Bedrock entry point for eligible customers, while GPT-6.2 Cyber remains a future commitment. Product teams should compare eligibility and complete-task cost.\n3. **An inspectable smaller-scale deep-research agent is available.** Ai2 released DR Tulu 2, a 4B agent, and its research environment. Benchmark advantages and simulation-to-real performance remain team claims.\n\n```mermaid\nflowchart LR\n  A[\"Models and research artifacts\"] --> C[\"Matched quality, license and cost tests\"]\n  B[\"Agent execution rules\"] --> D[\"Permission, false denial and bypass tests\"]\n  C --> E[\"Product decision\"]\n  D --> E\n```\n\n## High-signal developments\n\n### 1. Amazon releases the Ergo 1.0 open-weight model\n\n- **What happened:** Amazon announced Ergo 1.0 on Bedrock and made its weights downloadable under the Amazon Ergo Open-Weights License. Its model card claims more than 400 output tokens per second on Bedrock. Standard Global CRIS prices are $1/$3 per million input/output tokens; US cross-Region prices are $1.10/$3.30. Completed-task cost and performance comparisons are vendor evaluations.\n- **Why it matters / lens:** Product teams can compare quality, retries, price and license on matched agent tasks. Investment observers can track the effect of AWS's own model on platform distribution and margins. Open weights do not by themselves establish open source; AWS says Bedrock access excludes China Regions.\n- **Original sources:** [AWS announcement](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/); [model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html). **Published:** 2026-12-01 (page date; the URL's month is not used as evidence). **Source type:** Vendor announcement and official documentation. **Corroboration:** Two materials from the same corporate group confirm access and specifications; no independent task evaluation found. **Confidence:** High for release and pricing; performance comparisons unverified. **Trend:** Heating up (first-party models and task cost).\n\n### 2. AWS previews Greenlight for agent tool permissions\n\n- **What happened:** AWS introduced Greenlight in preview. It drafts deterministic rules from documents and execution traces, then deploys them to AgentCore Gateway or Strands Box after human approval to check calls before tool execution. Unapproved calls are denied by default. Scope and production results remain to be tested.\n- **Why it matters / lens:** Product teams can move tool permissions from prompt instructions to the call boundary and test false denials, rule updates, auditability and bypasses. The editorial angle is governance entering agent runtime.\n- **Original sources:** [AWS announcement](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/); [product page](https://aws.amazon.com/greenlight/). **Published:** 2026-12-01. **Source type:** Vendor announcement and product page. **Corroboration:** Two sources from the same vendor; no independent deployment result. **Confidence:** High for preview release; protection effectiveness unverified. **Trend:** Heating up (agent execution controls).\n\n### 3. OpenAI and AWS expand Daybreak model distribution\n\n- **What happened:** The partners announced an expanded agreement. GPT-6 Cyber became available to eligible Bedrock customers on December 1; Sol and Luna are offered through Daybreak Blue. GPT-6.2 Cyber is described only as coming later. This is a new access channel for existing models, not a new-model debut.\n- **Why it matters / lens:** Product teams should verify region, eligibility, limits, pricing and data boundaries. Investment observers should track cloud distribution without treating a channel announcement as a model-capability leap.\n- **Original sources:** [OpenAI announcement](https://openai.com/index/openai-aws-reinvent-2026/); [AWS GPT-6 Cyber model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html). **Published:** 2026-12-01. **Source type:** Partner announcement and platform documentation. **Corroboration:** Both partners confirm access; actual customer availability remains eligibility-dependent. **Confidence:** High for channel announcement; access scope needs direct testing. **Trend:** Launched for eligible customers; future model pending.\n\n### 4. Ai2 releases the DR Tulu 2 deep-research agent\n\n- **What happened:** Ai2 released DR Tulu 2, a 4B deep-research agent, alongside the DR-Anything local simulated research environment, with code, data and weights available. The team reports results on several deep-research benchmarks and a small simulation-to-real gap; neither outcome has been independently replicated.\n- **Why it matters / lens:** Product teams can compare a smaller agent on real multi-step research, citation accuracy, latency and complete-task cost. Technical readers can inspect the environment and training method. A research agent is not a new foundation-model family or a validated production product.\n- **Original source:** [Ai2 article and artifact entry point](https://huggingface.co/blog/allenai/dr-tulu2). **Published:** 2026-12-01. **Source type:** Research organization primary release and available artifacts. **Corroboration:** Artifacts are inspectable; performance and simulation transfer remain team claims. **Confidence:** High for release; effectiveness unverified. **Trend:** First appearance.\n\n## Next checks\n\n- Use matched multi-step tasks to compare Ergo, Daybreak-accessible models and DR Tulu 2 on quality, citation accuracy, retries and complete-task cost.\n- Test Greenlight false denials, unauthorized calls and human approval; keep looking for sustained player evidence on world models.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

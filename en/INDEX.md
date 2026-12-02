@@ -6,6 +6,7 @@
 
 ### December
 
+- [2026-12-02 AI Daily Brief (four primary-source developments)](daily/2026-12/2026-12-02.md) · [HTML](daily/2026-12/2026-12-02.html) · [中文](../daily/2026-12/2026-12-02.md)
 - [2026-12-01 AI Daily Brief (five high-signal items)](daily/2026-12/2026-12-01.md) · [HTML](daily/2026-12/2026-12-01.html) · [中文](../daily/2026-12/2026-12-01.md)
 
 ### November
