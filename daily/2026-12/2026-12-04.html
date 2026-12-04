@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-04</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-04.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-04.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 日报 · 2026-12-04\n\n[中文（当前）](2026-12-04.md) · [English](../../en/daily/2026-12/2026-12-04.md)\n\n- **采集截止：** 2026-12-04 11:00（北京时间）。主要收录 12 月 3 日发布、未见于[上期](2026-12-03.md)的消息；Gemini 4 Live 为 12 月 2 日补录。原文仅标日期时不推断时刻。[索引](../../INDEX.md) · [趋势](../../TRACKERS.md)。\n- **筛选：** 5 条可核查的一手动态。未以旧闻或二次转述凑满 20 条；公开发布、厂商评测与实际用户效果分别标注。\n\n## 今日关键结论\n\n1. **空间理解正成为多模态模型的独立竞争维度。** Ai2 Molmo 3 同时开放权重、数据和代码，主张提升几何与指向能力；成绩仍是团队评测，不能直接推断机器人或游戏世界的长期可靠性。\n2. **实时语音产品在延迟、多语言和可用渠道上分层。** Google 发布 Gemini 4 Live 与 Live Translate，Salesforce 发布可下载语音模型权重；两者均需用普通话及真实任务复测。\n3. **Agent 入口继续从手机和网页走向独立设备。** Meta Muse Charm 在美国有限发售；$299 硬件价格和首年连接服务不能单独证明留存或单位经济性。\n4. **对齐评测需要多种证据。** OpenAI 将静态评测、部署观察与对抗审计放在同一测量框架中，同时承认分布变化、监控漏检和外推局限；方法披露不等于安全效果已独立验证。\n\n```mermaid\nflowchart LR\n  A[\"模型与硬件发布\"] --> B[\"可检查工件及渠道\"]\n  B --> C[\"本地语言、空间任务和留存实测\"]\n  D[\"厂商评测与方法\"] --> C\n  C --> E[\"产品与选题判断\"]\n```\n\n## 高信号动态\n\n### 1. Ai2 发布开放权重空间视觉语言模型 Molmo 3\n\n- **发生了什么：** Ai2 发布 Molmo 3 4B 与 8B，连同训练数据、代码及评测材料，面向场景几何、3D 指向和多视角理解。团队报告部分空间基准优于若干商业模型，同时在部分分割任务落后专用模型。这里的“开放”以公开工件为依据，具体复用仍须检查各项许可。\n- **为什么重要 / 视角：** 产品决策可在真实图像、视角变换和指向任务中测错误率；内容选题可讨论视觉模型从描述转向空间定位。模型的 3D 理解结果不等于可持续交互的世界模型，也不证明机器人真机表现。\n- **原始信源：** [Ai2 发布及工件](https://huggingface.co/blog/allenai/molmo3)。**发布时间：** 2026-12-03。**信源类型：** 研究机构一手发布及开放工件。**交叉验证：** 工件可检查，所述成绩尚无独立同条件复测。**可信度：** 发布及工件高、效果待验证。**趋势：** 持续升温（继昨日 MolmoWeb 2 后的可检查视觉研究）。\n\n### 2. Google 发布 Gemini 4 Live 与 Live Translate（12 月 2 日补录）\n\n- **发生了什么：** Google 发布面向实时对话和翻译的 Gemini 4 Live、Gemini 4 Live Translate，称覆盖 70 多种语言并提供 2,000 多种预设声音；其首段语音延迟改善等数字为厂商评测。Gemini 应用已可用，Search、开发者 Gemini Live API 等正在逐步推出，企业渠道仍待推出；不同渠道不可视为同步覆盖。\n- **为什么重要 / 视角：** 产品决策应按普通话、口音、中断、翻译忠实度和端到端延迟测试；内容选题可比较实时语音从演示走向产品时的语言和接入差异。语言数量不等于每种语言质量相同。\n- **原始信源：** [Google 官方发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)。**发布时间：** 2026-12-02（补录）。**信源类型：** 厂商研究及产品公告。**交叉验证：** 单一厂商来源；性能与各渠道实际可用性待独立复测。**可信度：** 公告高、效果待验证。**趋势：** 持续升温（接续昨日多语言语音评测）。\n\n### 3. Salesforce 发布 SOV-Omni-1-Mini 语音理解模型权重\n\n- **发生了什么：** Salesforce Sovereign Intelligence 发布 SOV-Omni-1-Mini 权重，文章称采用 Gemma 4 31B 基础模型与语音编码器，并以 Apache 2.0 许可开放。团队依据 Artificial Analysis、Scale 和 VoiceBench 等外部榜单主张在若干开放权重语音任务领先；排名有公开榜单可查，客户真实任务表现仍未知。\n- **为什么重要 / 视角：** 产品决策可把可下载权重纳入私有部署与普通话任务测试，并核对所需显存、延迟和完整任务成本；知识梳理应区分模型权重、语音 Agent 系统和最终客户体验。\n- **原始信源：** [Salesforce 团队发布](https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini)；[Artificial Analysis τ-Voice 2.0](https://artificialanalysis.ai/speech-to-speech?agentic-performance=tau-voice-2)。**发布时间：** 2026-12-03。**信源类型：** 研究团队模型发布及外部榜单。**交叉验证：** 权重、许可与部分榜单可核查；独立客户任务复测未见。**可信度：** 发布高、实际性能待验证。**趋势：** 持续升温（接续 EVA-Multilingual 的跨语言验证需求）。\n\n### 4. Meta Muse Charm 在美国限量零售\n\n- **发生了什么：** Meta 称 Muse Charm 此前已通过 Muse 开售，12 月 3 日进入 Meta Lab 门店；设备定价 299 美元，面向美国 18 岁以上用户，配 2 英寸屏幕、指纹传感器、摄像头及首年无线服务。摄像头仅按请求拍摄和最长 24 小时续航均为厂商说明，后者受使用条件影响。\n- **为什么重要 / 视角：** 产品决策可观察专用 Agent 设备是否缩短任务发起路径，以及权限、隐私和手机协同是否清晰；投资观察需等待活跃、续费、退货及硬件毛利数据。小游戏属于设备交互，不是 AI 游戏或世界模型进展。\n- **原始信源：** [Meta 官方公告](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)。**发布时间：** 2026-12-03。**信源类型：** 厂商产品公告。**交叉验证：** 单一厂商来源；零售、续航及使用效果未独立核验。**可信度：** 公告高、体验与商业结果待验证。**趋势：** 持续升温（Agent 独立硬件入口）。\n\n### 5. OpenAI 披露对齐测量的三类方法与局限\n\n- **发生了什么：** OpenAI 说明其以静态评测、训练及部署观察、对抗性 Agent 审计测量模型对齐。文章明确称无法穷尽所有环境；监控器可能漏检，真实工作负载变化会影响模型比较，内部使用场景也不必然代表外部部署。\n- **为什么重要 / 视角：** 产品决策可将预发布测试与上线后监测分开设计，再安排外部红队及事件复盘；知识梳理应把方法披露视为研究框架，不视为模型已通过独立安全认证。\n- **原始信源：** [OpenAI 方法说明](https://openai.com/index/how-we-measure-alignment/)。**发布时间：** 2026-12-03。**信源类型：** 厂商研究与方法披露。**交叉验证：** 原文可核查，框架有效性及覆盖率没有独立验证。**可信度：** 方法披露高、实际控制效果待验证。**趋势：** 持续升温（接续昨日 Anthropic 内部对抗审阅披露）。\n\n## 下一轮观察\n\n- 用相同图像及空间任务复测 Molmo 3，并确认权重、数据、代码各自许可及硬件需求。\n- 用普通话真实任务比较 Gemini 4 Live 与 SOV-Omni-1-Mini 的延迟、忠实度、权限和成本；核查可用地区与账号层级。\n- 跟踪 Muse Charm 的真实采用与续费，以及对齐框架是否产生可公开检查的外部结果；继续寻找可持续交互的 AI 游戏世界模型新证据。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
