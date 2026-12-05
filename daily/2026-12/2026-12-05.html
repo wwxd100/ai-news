@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-05</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-05.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-05.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 日报 · 2026-12-05\n\n[中文（当前）](2026-12-05.md) · [English](../../en/daily/2026-12/2026-12-05.md)\n\n- **采集截止：** 2026-12-05 11:00（北京时间）。主要收录 12 月 4 日发布、未见于[上期](2026-12-04.md)的消息；VisionPsy2 为 12 月 3 日补录。原始页面只标日期时不推断具体时刻。[索引](../../INDEX.md) · [趋势](../../TRACKERS.md)。\n- **筛选：** 4 条可核查的模型与研究动态。同一模型的文章与技术材料合并，不以二次报道凑满 20 条。\n\n## 今日关键结论\n\n1. **开放权重与 API 发布必须分开判断。** 阿里 Qwen4-35B-A3B 的权重、许可和多种部署路径已可查；MiniMax M4 已提供 API 与研究材料，但其官方仓库仍写明权重即将发布。\n2. **端侧多模态从参数规模转向实际设备约束。** Qwen4 提供量化和本地推理生态，VisionPsy2 追求手机端视觉任务；“能运行”与目标设备上的延迟、发热、准确率仍是不同证据。\n3. **具身模型压缩开始给出具体板载指标。** Ash 在团队测试中可在 Jetson Orin Nano Super 8GB 上运行，原版 π0.5 在该团队默认配置下无法装入；跨软件栈对比不可直接外推。\n4. **AI 游戏仍缺新的可玩世界模型交付。** Qwen4 与 M4 涉及游戏开发或 3D 任务的厂商能力声明，不能据此推断持续交互、多人一致性或玩家体验。\n\n```mermaid\nflowchart LR\n  A[\"模型发布\"] --> B{\"交付层级\"}\n  B --> C[\"权重与许可\"]\n  B --> D[\"API 与价格\"]\n  C --> E[\"同设备、同任务复测\"]\n  D --> E\n  E --> F[\"产品选择\"]\n```\n\n## 高信号动态\n\n### 1. 阿里发布 Qwen4-35B-A3B 开放权重多模态模型\n\n- **发生了什么：** Qwen 团队于 12 月 4 日在 Hugging Face 和 ModelScope 提供 Qwen4-35B-A3B 权重；模型卡标注 Apache 2.0 许可、原生约 100 万 token 上下文，支持文本、图像和视频输入、文本输出。Hugging Face 同步提供 Transformers、llama.cpp、vLLM 等接入说明。主干约 35B 参数，另有嵌入及预测模块；不同材料对“激活参数”统计口径不同，本期不混用。\n- **为什么重要 / 视角：** 产品决策可把许可、显存、长上下文任务成功率与端到端成本放在同一测试表；内容选题可解释“开放权重 + 首日部署生态”的实际门槛。代码辅助 3D 或游戏开发不等于生成可玩世界模型。\n- **原始信源：** [Qwen 官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B)；[Qwen 官方仓库](https://github.com/QwenLM/qwen4)；[Hugging Face 发布说明](https://huggingface.co/blog/qwen4)。**发布时间：** 2026-12-04。**信源类型：** 厂商模型卡、仓库与平台合作发布。**交叉验证：** 权重及许可可直接查验；平台说明与厂商互证发布和适配，能力榜分尚需独立同条件复测。**可信度：** 交付高、性能待验证。**趋势：** 已落地（此前 Qwen4 小型号开放权重承诺）。\n\n### 2. MiniMax 发布 M4 研究与 API，权重尚未提供\n\n- **发生了什么：** MiniMax 介绍 M4 为总参数 2.74T、每 token 激活 66B 的原生多模态 MoE，支持约 100 万 token 上下文；官方列出 API、M Plan 和 MiniMax Code 入口及每百万输入 0.80 美元、输出 3.10 美元的标价。技术材料介绍 MSA2、MFlashKV 和 Forge V2.0 训练系统。官方 GitHub 仓库仍标注“将很快发布权重”，因此不能称作已开放权重。\n- **为什么重要 / 视角：** 产品决策应分开测试 API 可用性、上下文质量、完整任务成本与未来权重许可；投资观察可追踪异构算力效率主张。厂商基准、芯片吞吐和“游戏设计能力”未等于独立任务表现或可玩的世界模型。\n- **原始信源：** [MiniMax M4 官方文章](https://www.minimax.io/blog/m4)；[M4 官方仓库及权重状态](https://github.com/MiniMax-AI/MiniMax-M4)；[Forge V2.0 技术文章](https://huggingface.co/blog/MiniMaxAI/forge-v2)。**发布时间：** 2026-12-04（Forge 文章日期；M4 页面未提供可核查时刻）。**信源类型：** 厂商发布及研究材料。**交叉验证：** 同一厂商材料互证 API 与架构声明，不构成独立性能验证；权重状态可在仓库核查。**可信度：** 发布与权重状态高、性能及成本优势待验证。**趋势：** 首次出现。\n\n### 3. Ash 压缩机器人 VLA 并公布端侧测试\n\n- **发生了什么：** Multiverse Computing 将 π0.5 压缩为 Ash-Droid（1.51B）和 Ash-Libero（1.46B），发布模型权重。团队称两版在其指定任务基准高于原版；在 Jetson Orin Nano Super 8GB、JetPack 6.2.1 与其默认 PyTorch/TensorRT 配置下，Ash 的单次决策中位延迟分别为 230/221 毫秒，原版在该配置下无法装入。团队同时注明其他软件栈已有不同的原版运行结果，不可直接比较。\n- **为什么重要 / 视角：** 产品决策可复测相同相机输入、动作块、功耗及失败恢复；技术背景梳理应区分模拟任务、真机任务与板载推理速度。机器人 VLA 不是生成游戏环境动态的世界模型。\n- **原始信源：** [Ash 团队报告与模型链接](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)。**发布时间：** 2026-12-04。**信源类型：** 研究团队发布与自测。**交叉验证：** 权重可检查，基准与硬件结果由团队运行；独立同配置复测未见。**可信度：** 交付高、速度与泛化效果待验证。**趋势：** 持续升温（具身模型端侧化）。\n\n### 4. VisionPsy2 发布手机端小型视觉语言模型（12 月 3 日补录）\n\n- **发生了什么：** Tether AI Research 发布 VisionPsy2-850M 与经剪枝的 490M 模型，并提供 GGUF 权重与部署脚本。团队称 850M 版在其指定的 Galaxy S26+ 测试中占用约 1.2GB 内存、回答耗时不足 4 秒；26 项视觉基准的平均分和速度比较均为团队测量。\n- **为什么重要 / 视角：** 产品决策可在真实手机上测试 OCR、文档、连续多图问答的离线质量、内存、耗电和发热；内容选题可对比小模型压缩与实际用户体验。团队测试不证明所有手机或语言都有相同效果。\n- **原始信源：** [Tether AI Research 发布与工件](https://huggingface.co/blog/qvac/visionpsy2-blog)。**发布时间：** 2026-12-03（补录）。**信源类型：** 研究团队模型发布。**交叉验证：** 模型及代码可检查；手机性能与榜分尚无独立同条件复测。**可信度：** 交付高、设备效果待验证。**趋势：** 持续升温（端侧多模态）。\n\n## 下一轮观察\n\n- 在同一任务集比较 Qwen4 与 M4 的 API 质量、延迟、重试和成本；MiniMax 权重真正发布后再检查许可与本地部署。\n- 对 Ash 和 VisionPsy2 分别做板载/手机实测，记录硬件、软件栈与功耗，避免跨配置比较。\n- 继续查找世界模型的可玩性、控制延迟、状态一致性与玩家留存证据。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
