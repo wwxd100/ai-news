@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 周报 · 2026-W49（11 月 30 日–12 月 6 日）</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-W49.html" lang="zh-CN" aria-current="page">中文</a><a href="../en/weekly/2026-W49.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 周报 · 2026-W49（11 月 30 日–12 月 6 日）\n\n[中文（当前）](2026-W49.md) · [English](../en/weekly/2026-W49.md)\n\n- **编制日期：** 2026-12-07；依据[本周日报](../INDEX.md)及所列原始信源。12 月 1 日至 6 日有日报；11 月 30 日为无重大更新短报。本周发布量不能外推为全行业总量。\n- **证据边界：** 同一厂商的文章、模型卡与仓库可互证交付状态，不能视作独立性能实测；12 月 5 日两家公司发布的是同一联合声明。\n\n## 一周关键结论\n\n1. **模型选择先看交付层级，再看榜单。** [Qwen4 权重与 MiniMax M4 API](../daily/2026-12/2026-12-05.md)处于不同可获取状态；[Amazon Ergo](../daily/2026-12/2026-12-02.md)同时提供 Bedrock 与可下载权重。许可、硬件、完整任务成本及复测应分别核查。\n2. **Agent 正从模型能力走向运行位置和权限控制。** [AWS AI Factories、dots/Salesforce](../daily/2026-12/2026-12-03.md)与[Greenlight](../daily/2026-12/2026-12-02.md)涉及客户数据中心、持续任务、CRM 操作和调用前批准。公告与预览不等于所有地区都已可用或操作已安全。\n3. **空间、多语音与端侧具身的测试门槛更具体。** [Molmo 3、Gemini 4 Live](../daily/2026-12/2026-12-04.md)、[Ash 与 VisionPsy2](../daily/2026-12/2026-12-05.md)分别需要几何任务、普通话、特定设备软件栈及功耗复测。厂商基准不能替代产品体验。\n4. **AI 游戏创作链路有交付，可玩世界模型仍缺长期证据。** [The Sandbox Studio](../daily/2026-12/2026-12-03.md)是创作与发行平台；机器人 VLA、空间理解和单次视频生成并不自动构成可持续运行的游戏世界。\n5. **密码学披露使安全研究与基础设施迁移相连。** [OpenAI/Anthropic 联合声明及 NSA 公告](../daily/2026-12/2026-12-06.md)支持“有相关发现和迁移建议”，但未公开受影响算法、利用条件或独立复现。2027 年上半年的迁移目标仍待实际交付。\n\n```mermaid\nflowchart LR\n  A[\"模型与应用交付\"] --> B[\"许可、权限和设备约束\"]\n  C[\"安全披露\"] --> D[\"技术细节与迁移验证\"]\n  B --> E[\"同任务产品决策\"]\n  D --> E\n```\n\n## 趋势演变、反证与下一信号\n\n| 趋势 | 本周变化 | 限制或被纠正的判断 | 下一周期信号 |\n| --- | --- | --- | --- |\n| T01/T03 模型供给与分发 | [Ergo、Qwen4 已提供权重；M4 提供 API](../daily/2026-12/2026-12-05.md) | “可用 API 等于权重可下载”不成立；厂商性能优势尚非独立复测 | M4 权重与许可、同任务质量及完整成本 |\n| T04/T07 Agent 权限 | [Greenlight 预览、AI Factories 与 CRM 插件](../daily/2026-12/2026-12-03.md) | 预览和产品公告不证明地区覆盖、误拒率或越权风险 | 真实任务权限审计、批准机制与失败率 |\n| T02/T06 多模态端侧 | [Molmo 3、实时语音、Ash、VisionPsy2](../daily/2026-12/2026-12-05.md) | 指定设备或团队基准不能外推到所有硬件、语言和用户 | 普通话、几何任务、真机、延迟、功耗复测 |\n| T05 AI 游戏与世界模型 | [The Sandbox Studio 创作发行](../daily/2026-12/2026-12-03.md) | 游戏开发工具、机器人 VLA 和视频续写均不等于可玩世界模型 | 玩家留存、长时状态一致性与控制延迟 |\n| T07 安全与迁移 | [联合密码学披露](../daily/2026-12/2026-12-06.md) | 同一联合文本非两个独立来源；NSA 未公开弱点细节 | 技术范围、缓解建议、部署和第三方审计 |\n\n## 持续观察与下周检验\n\n1. 用相同工作负载比较模型/API、权重部署和 Agent 权限的质量、失败、人工介入与总成本。\n2. 对多模态和具身结果保留语言、硬件、软件栈、基准与真实任务的边界；要求可复现的设备数据。\n3. 把密码学迁移承诺和实际完成分开跟踪；若有新技术细节，再修正风险判断。\n4. 继续扫描可玩世界模型和 AI 游戏的玩家结果，不用演示或平台上线替代长期体验证据。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

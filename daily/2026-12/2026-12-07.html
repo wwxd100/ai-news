@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026-12-07</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-07.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-07.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 日报 · 2026-12-07\n\n[中文（当前）](2026-12-07.md) · [English](../../en/daily/2026-12/2026-12-07.md)\n\n- **采集截止：** 2026-12-07 11:00（北京时间）；与[上期](2026-12-06.md)去重。[索引](../../INDEX.md) · [趋势](../../TRACKERS.md) · [W49 周报](../../weekly/2026-W49.md)。\n- **筛选结论：今日无重大更新。** 本轮查阅主要厂商、Hugging Face、媒体及中英文模型发布线索，未找到在截止前可由一手资料核查、且未被前期日报收录的重大模型、产品或可玩世界模型交付。此前事件的汇编、社区讨论和未来发布预测均不重复计数。\n\n## 今日关键结论\n\n1. **本轮新增的可交付内容是 W49 周期复盘。** [周报](../../weekly/2026-W49.md)梳理模型交付层级、Agent 权限、端侧多模态和密码学披露；它不代表今天有新的产品发布。\n2. **密码学事件仍需等待公开技术细节。** [12 月 6 日日报](2026-12-06.md)记录的是两家公司联合声明和 NSA 公告；截至本轮未见可独立验证受影响算法范围、利用条件或迁移完成情况的新材料。\n3. **可玩世界模型仍缺新的玩家证据。** 本周机器人 VLA、空间理解与游戏创作平台的发布，不应合并为“已交付长期可玩生成世界”的结论。\n\n```mermaid\nflowchart LR\n  A[\"今日一手信源扫描\"] --> B[\"无达标新交付\"]\n  B --> C[\"发布双语短报\"]\n  C --> D[\"W49 趋势复盘与下期观察\"]\n```\n\n## 高信号动态\n\n**今日无重大更新。** 本期没有符合门槛的新条目；相关事件的原始信源、发布时间、信源类型、交叉验证与可信度见[昨日](2026-12-06.md)和[W49 周报](../../weekly/2026-W49.md)。\n\n## 下一轮观察\n\n- 关注 MiniMax M4 权重是否真正发布，并核查许可及独立同任务测试；不要把 API 可用视为权重已开放。\n- 留意后量子迁移的可核查部署里程碑，以及可玩世界模型的控制延迟、持续状态与玩家实测。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
