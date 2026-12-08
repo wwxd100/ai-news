@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-08</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-08.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-08.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-08\n\n[中文（当前）](2026-12-08.md) · [English](../../en/daily/2026-12/2026-12-08.md)\n\n- **采集截止：** 2026-12-08 11:00（北京时间）；与[上期](2026-12-07.md)及[W49 周报](../../weekly/2026-W49.md)去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md)。\n- **本期：** 4 条 12 月 7 日发布的动态、2 条 12 月 3 日遗漏事项的明确补录。原文只有日期时不推定时分。未找到需要单列的中国厂商新发布；fal 上架的 HappyWan 属于中国模型的第三方平台交付，其能力描述仍待独立验证。信息不足 20 条，不以转述凑数。\n\n## 今日关键结论\n\n1. **语音识别的可下载交付继续增强。** Cohere 发布 Transcribe 2 系列及模型文件；领先准确率是厂商测评，中文口音、噪声和重叠语音须同任务实测。\n2. **Agent 的流程使用增多，不自动带来最终产出。** Anthropic 参与的随机试验发现更多研究项目启动和更多清洗、分析使用，但六个月内论文发布/投稿及质量没有可检测的改善；不能将早期采用者的相关性当因果。\n3. **游戏创作工具与可玩世界模型必须分开。** 12 月 3 日遗漏的 Google Pillowfort 可制作、编辑及导出 2D/3D 游戏；这是 AI 辅助游戏制作产品，不是持续生成环境状态的世界模型。\n4. **视频生产与 Agent 运行时出现新入口。** Pomelli 增加营销短视频工作流，fal 上架 HappyWan；12 月 3 日遗漏的 Gemini API 会话中指令/工具更新仍处预览。分别测试成片返工、供应商能力和后端权限执行。\n\n```mermaid\nflowchart LR\n  A[\"一手发布\"] --> B[\"可核查交付\"]\n  B --> C[\"语音与视频任务实测\"]\n  B --> D[\"游戏编辑与导出测试\"]\n  B --> E[\"Agent 最终产出与权限测试\"]\n```\n\n## 高信号动态\n\n### 1. Cohere 发布 Transcribe 2 与 Transcribe 2 Nano\n\n- **发生了什么｜已确认：** Cohere 发布两款自动语音识别模型，提供 API 和可下载模型文件；[Transcribe 2 模型卡](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)列出 Apache 2.0 许可。两款型号分别针对服务器和较小的本地部署，并支持时间戳等转录功能。Cohere 称在其测试集上降低词错率，此成绩属于厂商评测。\n- **为什么重要｜产品决策、内容选题：** 语音字幕、访谈检索和本地处理多一个可部署选择；先以中文、混语、噪声和长音频测错误率、延迟和完整处理成本。\n- **原始信源：** [Cohere 发布文](https://cohere.com/blog/transcribe-2)；[模型卡及文件](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)。**发布时间：** 2026-12-07。**信源类型：** 公司公告、模型工件。**交叉验证：** 文件与许可可核查；两处同属发布方，准确率暂无独立同条件复测。**可信度：** 交付高，性能主张待验证。**趋势：** 持续升温。\n\n### 2. Anthropic 参与的随机试验：更多研究启动，六个月论文产出未显著增加\n\n- **发生了什么｜研究结果：** 研究者将 400 名此前未采用编程 Agent 的定量社会科学研究者随机分配 Claude Code 使用权，并与对照组跟踪六个月。实验组在清洗、分析和稳健性检验中使用 AI 更多，启动的实证项目多 14%；公开发布或投稿论文未显著增加，研究质量也未见可检测差异。早期自愿采用者产出较多属于观察性比较，不能解释为本试验的因果效果。\n- **为什么重要｜产品决策、投资观察、知识扫盲：** 评估 Agent 时要分别量度中间步骤、已完成交付物和质量；六个月也可能短于论文完成周期，不能据此断言长期效果为零。\n- **原始信源：** [Anthropic 研究说明](https://www.anthropic.com/research/social-science-rct)；[工作论文](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf)。**发布时间：** 2026-12-07。**信源类型：** 研究公告、论文。**交叉验证：** 论文提供方法与结果，但与公告同一研究团队；尚无独立重复试验。**可信度：** 研究设计与所报结果高，跨学科外推待验证。**趋势：** 首次出现的因果证据。\n\n### 3. Google Labs Pomelli 增加三类营销视频功能\n\n- **发生了什么｜已确认：** Pomelli 增加照片转品牌风格竖屏宣传片、手机素材剪辑精彩片段、静态图生成短循环动画，生成后可下载。Google 称实验功能在 Pomelli 已开放国家以英文免费提供，限 18 岁以上；效果可能不同。\n- **为什么重要｜内容选题、产品决策：** 内容制作入口从单次生成转向素材组织和快速成片；需比较品牌一致性、修改成本与成片转化，不能将功能上线写成营销效果已证实。\n- **原始信源：** [Google Labs 公告](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/)。**发布时间：** 2026-12-07。**信源类型：** 公司博客。**交叉验证：** 单一官方信源；暂无独立成片与商业效果测评。**可信度：** 功能公告高，效果待验证。**趋势：** 已落地的产品功能。\n\n### 4. fal 上架 HappyWan 视频生成接口\n\n- **发生了什么｜已确认与厂商主张：** fal 的 12 月 7 日变更日志列出 HappyWan 接口，平台提供文本、图片及参考素材转视频等入口。fal 称模型由阿里巴巴提供、单次最长 45 秒并可用多份参考素材；这些规格及画面一致性来自平台描述，尚未由阿里巴巴原始公告或独立测试交叉确认。\n- **为什么重要｜产品决策、内容选题、投资观察：** 可接入性是实际产品增量；视频工作流仍须按同脚本测时长、角色/镜头一致性、声音、失败率和总成本。\n- **原始信源：** [fal 产品页](https://fal.ai/happy-wan)；[fal 12 月 7 日变更日志](https://fal.ai/changelog)。**发布时间：** 2026-12-07（日志按 UTC）。**信源类型：** 第三方平台产品页、变更日志。**交叉验证：** 两处同一平台，接口上架可核查；模型归属、规格和实际质量尚缺独立验证。**可信度：** 上架高，能力主张中。**趋势：** 首次出现的分发入口。\n\n### 5. 补录：Google Labs Pillowfort 游戏创作画布（原发布 12 月 3 日）\n\n- **发生了什么｜已确认：** Google Labs 推出基于 Gemini 4 家族的实验性网页画布，可从想法、草图或已有游戏开始创建、修改、分享及导出可玩的 2D/3D 游戏。Google 公布初期地区与年龄限制。此事漏收于[12 月 3 日日报](2026-12-03.md)，现按原始日期补录。\n- **为什么重要｜产品决策、内容选题、AI 游戏：** 对游戏创作者应验证编辑可控性、导出项目的可维护性和玩家体验。游戏开发工具不等于可持续响应玩家操作的生成式世界模型。\n- **原始信源：** [Google Labs 公告](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/)。**发布时间：** 2026-12-03。**信源类型：** 公司博客。**交叉验证：** 单一官方信源；尚缺独立导出、可玩性与留存测试。**可信度：** 产品公告高，实用效果待验证。**趋势：** 补录、已落地的实验入口。\n\n### 6. 补录：Gemini API 会话中更新系统指令与工具（原发布 12 月 3 日）\n\n- **发生了什么｜已确认：** Google 在 Gemini API Interactions API 的 v1beta 预览中加入 `system_input`，可在会话中追加系统指令，或增删可用工具，同时保留已有轮次的提示缓存资格；支持 Gemini 4 系列。此事漏收于[12 月 3 日日报](2026-12-03.md)，现补录。\n- **为什么重要｜产品决策、知识扫盲：** 长会话 Agent 的模型侧规则与工具集合更易更新；真实账户授权与工具执行仍须由服务端把关，不能把提示词优先级视为安全边界。需实测缓存命中、冲突指令和撤权后的调用阻断。\n- **原始信源：** [Google 开发者公告](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)。**发布时间：** 2026-12-03。**信源类型：** 官方开发者博客。**交叉验证：** 单一官方信源；预览版缓存与权限效果暂无独立实测。**可信度：** 接口公告高，运行效果待验证。**趋势：** 补录、预览待验证。\n\n## 后续观察\n\n- 对 Cohere 做普通话、长音频及重叠说话同任务测试，区分许可、推理成本与模型能力。\n- 对 Pillowfort 做导出与多人协作评测；对 HappyWan、Pomelli 做固定素材、固定脚本的成片返工和成本测试。\n- 跟踪编程 Agent 随机试验的更长期交付物，同时对 Gemini API 预览做服务端撤权测试。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
