@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-11</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-11.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-11.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-11\n\n[中文（当前）](2026-12-11.md) · [English](../../en/daily/2026-12/2026-12-11.md)\n\n- **采集截止：** 2026-12-11 10:30（北京时间）；对照[上期](2026-12-10.md)、[索引](../../INDEX.md)及[趋势追踪](../../TRACKERS.md)。原文只有日期时不推定时分。\n- **本期：** 7 条 12 月 10 日一手动态。扫描中英文模型、应用、AI 游戏、基金和研究信源；未找到可核实的当期可玩世界模型或中国基础模型新发布。达标事项少于通常的 20–30 条，不用转述凑数。\n\n## 今日关键结论\n\n1. **AI 科学研究沿两条验证链推进。** AlphaFold Kinome 发布超过 1.5 亿条激酶信号预测，并有特定酵母细胞实验；OpenAI 的 CryoAnalysisBench 则测量 Agent 处理冷冻电镜数据。预测数据、基准分数与广泛实验效用分别验证。\n2. **语音模型进入长音频和实时 Agent 流程。** Google 发布批量与流式 Gemini Transcribe 模型；可用性已公告，中文、噪声、专有词和端到端成本仍需同任务测试。\n3. **前沿安全判断出现明确变化。** Anthropic 将自动化 AI 研发的灾难性风险从“低”改为“不确定”，同时称尚未完全自动化 AI 研发。这是公司自评，不代表已发生灾难事件。\n4. **Agent 的分发和复用正在变成界面能力。** Gemini 增加连接应用，Chrome 的 Gemini Skills 支持参考文件、聊天创建及按场景自动调用；授权、误触发和跨工具兼容需要产品实测。\n\n```mermaid\nflowchart LR\n  A[\"新模型与研究\"] --> B[\"可检查工件\"]\n  B --> C[\"独立实验与同任务测试\"]\n  D[\"Agent 产品入口\"] --> E[\"权限和实际完成率\"]\n```\n\n## 高信号动态\n\n### 1. Google DeepMind 发布 AlphaFold Kinome 与激酶信号预测数据\n\n- **发生了什么｜已确认与研究者主张：** 基于 AlphaFold 3 的 AlphaFold Kinome 预测激酶与目标蛋白的相互作用；Google DeepMind 与 EMBL-EBI 将六种物种的超过 1.5 亿条预测纳入 AlphaFold Database，供非商业研究使用。团队报告在裂殖酵母中用活细胞实验验证了部分新预测；其“优于肽筛查”等性能比较仍属作者评估。\n- **为什么重要｜产品决策、投资观察、知识扫盲：** 科学模型的交付包括数据和置信分层，而非单一演示。湿实验支持特定预测，不能外推到全部位点、人体疾病结论或药物发现收益。\n- **原始信源：** [Google DeepMind 公告](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)；[AlphaFold Database](https://www.alphafold.ebi.ac.uk/)；[Nature 独立报道](https://www.nature.com/articles/d41586-026-04042-7)。**发布时间：** 2026-12-10。**信源类型：** 研究团队公告、数据库、科技媒体。**交叉验证：** 数据库收录及报道可独立核查；广泛预测精度尚需外部复现。**可信度：** 数据发布高，泛化效果待验证。**趋势：** AI 科学可检查工件持续升温。\n\n### 2. Google 发布 Gemini Transcribe 1 与 Gemini Transcribe Live 1\n\n- **发生了什么｜已确认与厂商主张：** 批量模型面向最长 8 小时录音，流式模型面向实时语音 Agent；Google 宣布两者可通过 Gemini API 和 AI Studio 使用，支持至多 1,000 个自定义术语。8 位说话人识别和词级时间戳适用于不足 15 分钟的录音。官方以外部榜单作性能对比，但本文不直接采信名次。\n- **为什么重要｜产品决策、内容选题：** 语音产品需要分别测试实时延迟、长音频切段、中文专有词、说话人标注、隐私和总成本；可用性不等于这些负载的稳定质量。\n- **原始信源：** [Google 发布说明](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)；[DeepMind 模型卡](https://deepmind.google/models/model-cards/gemini-transcribe-1/)。**发布时间：** 2026-12-10。**信源类型：** 官方博客、模型卡。**交叉验证：** 同属 Google，属内部互证；音质和价格待独立实测。**可信度：** 上线与接口说明高，性能主张待验证。**趋势：** 语音 Agent 交付持续升温。\n\n### 3. OpenAI 与 Ligo Biosciences 发布 CryoAnalysisBench\n\n- **发生了什么｜已确认与厂商评测：** 100 个冷冻电镜任务覆盖密度图重建、原子模型构建、端到端流程及局部分辨率改进。OpenAI 称 GPT-6.2 Astra 可在隔离容器中编写分析代码，部分较简单样本的结果接近专家；官方也指出早期决策错误会损害后续结果。\n- **为什么重要｜产品决策、投资观察、知识扫盲：** 这为科学 Agent 提供了可复核的任务定义，但公司基准不能直接证明复杂样本、实验室生产效率或临床价值。应比较结果质量、专家复核时间和失败恢复。\n- **原始信源：** [OpenAI 研究公告](https://openai.com/index/reconstructing-molecular-structures-with-ai/)。**发布时间：** 2026-12-10。**信源类型：** 厂商研究与合作方评测。**交叉验证：** 单一合作项目披露，未见独立完整复现。**可信度：** 研究发布高，通用效用待验证。**趋势：** 科学 Agent 任务评测持续升温。\n\n### 4. Anthropic 更新对齐及自动化 AI 研发风险判断\n\n- **发生了什么｜公司自评：** Anthropic 称对齐失误的灾难性风险仍评为“低”，但较 8 月上升；将自动化 AI 研发风险由“低”改为“不确定”，并明确称尚未完全自动化 AI 研发。公司同时披露延后下一前沿模型的预训练、加强安全措施，并试验新模型用于能力研究前的等待期。\n- **为什么重要｜产品决策、投资观察：** 模型供应和安全治理可能影响发布时间与访问政策；风险等级是厂商根据内部模型和主观判断所作评估，不是可直接比较的外部事故率。\n- **原始信源：** [Anthropic 公告](https://www.anthropic.com/news/risk-report-updates)；[风险政策页](https://www.anthropic.com/responsible-scaling-policy)。**发布时间：** 2026-12-10。**信源类型：** 公司风险报告更新、政策页。**交叉验证：** 两页同属 Anthropic，缺独立内部模型核验。**可信度：** 政策变化高，风险定量判断待验证。**趋势：** 风险评估反转（自动化研发由低转不确定）。\n\n### 5. Gemini 应用增加连接服务，扩展可委托任务\n\n- **发生了什么｜已确认与上线口径：** Google 宣布 Gemini 应用增加 any.do、ReadAI、GoDaddy 等连接；Apple Health 接入仍属未来计划。官方称累计已有超过 70 个连接应用，新连接从 12 月 10 日起逐步开放。\n- **为什么重要｜产品决策、内容选题：** Agent 入口的价值取决于跨应用完成率、可撤销授权、数据边界及第三方可靠性；连接数量不等于实际使用和任务价值。\n- **原始信源：** [Google Gemini 应用公告](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/)。**发布时间：** 2026-12-10。**信源类型：** 官方产品博客。**交叉验证：** 单一厂商信源；各地区可用性与任务表现待测试。**可信度：** 公告高，使用效果待验证。**趋势：** Agent 跨应用分发持续升温。\n\n### 6. Chrome 的 Gemini Skills 支持参考文件与自动选择\n\n- **发生了什么｜已确认与推出计划：** Google 宣布 Chrome 桌面端的 Gemini Skills 可附参考文件，可通过对话创建或导入开放 SKILL.md 格式，并在相关网页情境中自动调用已保存的 Skill。用户可逐项关闭自动调用；发送邮件等敏感动作需要确认。功能正向受支持地区和语言推出。\n- **为什么重要｜产品决策、内容选题：** 复用工作流从提示词库转向带上下文的浏览器执行入口。需测试自动选择的误触发率、参考文件权限、导入安全与确认机制。\n- **原始信源：** [Google Chrome 产品公告](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/)。**发布时间：** 2026-12-10。**信源类型：** 官方产品博客。**交叉验证：** 单一厂商信源，部署覆盖与安全效果待实测。**可信度：** 功能公告高，稳定性待验证。**趋势：** Agent 技能复用持续升温。\n\n### 7. Tacit Labs 公布 4,800 万美元 A 轮；a16z 提出“建模科学家判断”观点\n\n- **发生了什么｜融资事实与投资方观点：** Tacit Labs 宣布获红杉与 a16z 领投的 4,800 万美元 A 轮，目标是用科学家的决策轨迹、实验数据和评测环境训练生命科学 AI。a16z 投资人 Lisha Li、Sean Cai、Martin Casado 主张“建模科学家，而不只建模科学”，认为专家判断轨迹可成为科学 Agent 的训练路径。\n- **为什么重要｜投资观察、产品决策：** 资金流向科学任务数据与评测基础设施，尚不能证明模型能独立完成药物研发。观点依据是编码和数学任务中的轨迹训练经验；局限是生命科学实验慢、反馈稀缺，跨领域扩展尚无充分证据。\n- **原始信源：** [Tacit Labs 公告](https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a)；[a16z 投资说明](https://a16z.com/announcement/investing-in-tacit-labs/)。**发布时间：** 2026-12-10。**信源类型：** 公司融资公告、投资方观点。**交叉验证：** 融资双方分别确认；技术路线效果仍属当事方主张。**可信度：** 融资公告高，投资论点待验证。**趋势：** 科学 Agent 数据基础设施首次出现。\n\n## 下一轮观察\n\n- 核查 AlphaFold Kinome 数据的独立复现与跨物种误差；对 CryoAnalysisBench 关注复杂样本、失败恢复和专家审阅成本。\n- 用中英文噪声音频对 Gemini Transcribe 做同任务测试；记录 Gemini/Chrome 连接授权与 Skill 自动触发边界。\n- 跟踪 Anthropic 风险评估后续政策执行及 Tacit Labs 可公开评测；继续扫描可玩的世界模型与中国厂商原始发布。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
