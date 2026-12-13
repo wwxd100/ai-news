@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Industry Briefing · 2026-12-13</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-13.html" lang="zh-CN">中文</a><a href="2026-12-13.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Industry Briefing · 2026-12-13\n\n[English (current)](2026-12-13.md) · [中文](../../../daily/2026-12/2026-12-13.md)\n\n- **Collection cutoff:** December 13, 2026, 11:30 Beijing time; deduplicated against the [December 12 brief](2026-12-12.md) and this month's archive. [Index](../../INDEX.md) · [Trend tracker](../../../TRACKERS.md). No time is inferred when a source provides only a date.\n- **Selection: No major update today.** A scan of model developers, Hugging Face, major media, Chinese- and English-language communities and leading investor publications found no major model, product or AI gaming launch in the window that merits a separate item and has primary-source verification. This edition catches up on two high-signal releases from December 9–10. They are not presented as new launches today, and secondary retellings are not used to fill the usual 20–30 slots.\n\n## Today's key conclusions\n\n1. **Image-creation controls continue to advance.** Midjourney V9 became the default model on December 9, adding Thinking and 4K upscaling. Text accuracy, character continuity and actual editing effort still need matched-task tests.\n2. **Reconstructing multimodal content from brain activity remains research.** Meta's Brain Perception Decoder demonstrates reconstruction of video, sound and text from fMRI recorded while people watched films. The team acknowledges that it mostly recovers the gist of scenes, and code has not shipped. This is neither a real-time mind-reading product nor a gaming world model.\n\n```mermaid\nflowchart LR\n  A[\"Scan sources today\"] --> B[\"No qualifying major new event\"]\n  B --> C[\"Catch up with original dates and delivery status\"]\n  C --> D[\"Test creative quality and research reproducibility\"]\n```\n\n## High-signal catch-ups\n\n### 1. Midjourney V9 becomes the default image model (December 9 catch-up)\n\n- **What happened | Confirmed and vendor claims:** Midjourney's documentation says V9 became the default image model on its website and Discord on December 9. It supports prompts up to four times longer than V8.2, Thinking mode, 4K upscaling and one-direction tiling. The company claims improvements in prompt following, text rendering and character consistency during edits. V9 image edits still use an updated V8.2 Edit Model.\n- **Why it matters | Product decisions, editorial planning:** Run matched-prompt A/B tests for poster text, recurring characters and high-resolution assets, recording manual edits, retries and GPU time. Feature documentation and vendor quality claims do not establish consistency across a whole work. This is an image model, not a persistent interactive world model.\n- **Primary sources:** [Midjourney version documentation](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version); [V9 public model summary](https://docs.midjourney.com/hc/en-us/articles/51097586555149-Public-Summary-V9). **Published:** December 9, 2026 (default-version launch; caught up here); public summary updated December 10, 2026. **Source type:** Official product documentation and vendor model summary. **Cross-check:** Both are Midjourney sources; independent quality and cost tests remain open. **Confidence:** High for release and features; effects unverified. **Trend:** Multimodal creative control continues to heat up.\n\n### 2. Meta publishes Brain Perception Decoder fMRI multimodal reconstruction research (December 10 catch-up)\n\n- **What happened | Confirmed and researcher claims:** Meta FAIR's project page and paper repository present Brain Perception Decoder. Using up to 30 seconds of functional magnetic resonance imaging (fMRI) recorded while people watched films, it reconstructs continuous video, sound and text. The team says scene gist is reconstructed better than with existing decoders, but pixels, waveforms and wording remain imprecise. The repository currently says code will be released after paper acceptance; the MIT license file does not establish delivery of model code or weights.\n- **Why it matters | Technical context, editorial planning, investment monitoring:** The research probes neural representations across vision, hearing and language. Testing generalization across participants and films requires code, data and independent replication. The current demo does not support claims of real-time mind reading, exact film recovery or a consumer interface.\n- **Primary sources:** [Meta FAIR research portal](https://facebookresearch.github.io/neuroai/); [official Brain Perception Decoder repository and abstract](https://github.com/facebookresearch/brain-perception-decoder). **Published:** December 10, 2026 (team disclosure; caught up here). **Source type:** Research-team portal and paper repository. **Cross-check:** Both are from the same research team; independent replication is not available. **Confidence:** High for disclosure and examples; generalization and practical access unverified. **Trend:** Brain-signal multimodal decoding first appears here; engineering value unverified.\n\n## Watch next\n\n- Test V9 text, character continuity, export and labor cost; separate image quality from consistency across a long narrative.\n- Await Brain Perception Decoder code and reproducible experiments; watch acquisition conditions, individual calibration and privacy boundaries.\n- Continue tracking GPT‑6.3 Astra's real permission boundaries and cost, and long-running player tests of world models.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
