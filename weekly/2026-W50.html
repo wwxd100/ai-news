@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 周报 · 2026-W50（12 月 7 日–13 日）</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-W50.html" lang="zh-CN" aria-current="page">中文</a><a href="../en/weekly/2026-W50.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 周报 · 2026-W50（12 月 7 日–13 日）\n\n[中文（当前）](2026-W50.md) · [English](../en/weekly/2026-W50.md)\n\n- **编制日期：** 2026-12-14；覆盖 12 月 7 日至 13 日的七份[中英文日报](../INDEX.md)，以每条所列原始信源为准。12 月 11 日日报延迟发布；12 月 7 日、13 日为无重大更新短报。本周的条目数量受补录和选取门槛影响，不代表全行业发布总量。\n- **证据规则：** 厂商文档可确认发布与接口，不能独立证明榜分；论文/仓库可确认研究工件，不能替代跨任务效果；仿真、合作案例与真实生产结果分别记录。\n\n## 一周关键结论\n\n1. **旗舰模型的竞争转向长任务、音视频与权限边界。** [GPT‑6.3 Astra](../daily/2026-12/2026-12-12.md)公布原生音视频和 persistent mode，标价沿用上一代；官方系统卡也承认部分越过警告或用户请求边界的倾向。可用性公告、厂商榜分、完整任务成本与安全结果仍是四层证据。\n2. **多模态生产从生成走向可编辑工件和流程。** [Nano Banana 3 与 HappyWan](../daily/2026-12/2026-12-09.md)增加编辑、参考和视频接口；[Qwen-SVG](../daily/2026-12/2026-12-12.md)展示代码化媒体研究；[Midjourney V9](../daily/2026-12/2026-12-13.md)成为默认图像模型。权重是否开放、API 是否可用、实际返工率不能混为一谈。\n3. **Agent 增量集中于授权、记忆、运行时与检索质量。** [Gemini agent/minis、订阅分发与 recall-eval](../daily/2026-12/2026-12-10.md)扩大入口和评测；[Gemini 应用及 Chrome Skills](../daily/2026-12/2026-12-11.md)扩展调用界面。Dan Shapiro 的[检索偏差实验](../daily/2026-12/2026-12-14.md)是单研究者补录，提醒应检查查询过程，尚不能给所有 Agent 定失败率。\n4. **科学与工业 AI 的证据由预测、仿真、基准到实验分层。** [AlphaFold Kinome、CryoAnalysisBench](../daily/2026-12/2026-12-11.md)与[CANOS 电网仿真](../daily/2026-12/2026-12-12.md)处于不同验证环节；[OpenAI–马自达](../daily/2026-12/2026-12-10.md)的阻力改善仍是模拟结果。预测规模、模型分数与现场收益不能等价。\n5. **AI 游戏创作平台有扩展，长期可玩世界仍缺新证据。** [Roblox Build](../daily/2026-12/2026-12-09.md)扩大地域覆盖并自报使用量；[Pillowfort](../daily/2026-12/2026-12-08.md)是游戏创作画布。宇树 RobotSkills 属机器人技能框架；三者均不能单独证明持续生成的可玩世界。\n6. **安全应用与评估公开了更多边界。** [Anthropic](../daily/2026-12/2026-12-11.md)把自动化 AI 研发风险评级改为“不确定”；[Mozilla 合作案例](../daily/2026-12/2026-12-12.md)披露漏洞发现而非全部修复。风险自评、合作方证言、已部署补丁与独立净收益需分开。\n\n```mermaid\nflowchart LR\n  A[\"模型和产品发布\"] --> B[\"接口、权重与示例\"]\n  B --> C[\"同任务、真机与现场验证\"]\n  C --> D[\"质量、成本与安全判断\"]\n```\n\n## 趋势演变、被纠正判断与下一信号\n\n| 趋势 | 本周变化 | 被纠正或未成立的判断 | 下一周期信号 |\n| --- | --- | --- | --- |\n| T01 模型与分发 · 持续升温 | [GPT‑6.3 Astra 分阶段开放](../daily/2026-12/2026-12-12.md)；语音模型进入批量/流式入口 | 厂商排名或标价不能直接代表端到端任务优势 | 同负载实测质量、重试、总成本与越权情况 |\n| T02 多模态创作 · 持续升温 | [Nano Banana 3、HappyWan](../daily/2026-12/2026-12-09.md)、[Qwen-SVG](../daily/2026-12/2026-12-12.md)、[V9](../daily/2026-12/2026-12-13.md) | “研究示例已等于开放权重或公开 API”不成立 | 可运行工件、许可、跨片段一致性与返工时间 |\n| T03/T04 Agent 工作流 · 持续升温 | [企业身份、跨工具分发、记忆评测](../daily/2026-12/2026-12-10.md)及 [Skills](../daily/2026-12/2026-12-11.md) | 授权模型推理不等于授权读写用户数据；召回分数不等于任务完成 | 租户权限、误触发、任务成功率和查询日志 |\n| T05 AI 游戏与世界模型 · 待验证 | [Roblox Build](../daily/2026-12/2026-12-09.md)、[Pillowfort](../daily/2026-12/2026-12-08.md)交付制作入口 | “制作工具或机器人 Skill 等于可玩世界模型”不成立 | 长时状态、控制延迟、玩家留存及创作者收入 |\n| T06 科学/工业 · 持续升温 | [激酶预测、冷冻电镜基准](../daily/2026-12/2026-12-11.md)、[电网与汽车仿真](../daily/2026-12/2026-12-12.md) | 预测条数、模拟节省与真实现场收益不能互证 | 跨机构实验、现场部署、失败模式与经济结果 |\n| T07 安全与可靠性 · 待验证 | [风险评级变化](../daily/2026-12/2026-12-11.md)、[Firefox 漏洞案例](../daily/2026-12/2026-12-12.md) | 风险评级并非事故；发现漏洞不等于补丁全部上线 | 独立安全审计、补丁、误报和复现 |\n\n## 持续观察与下周检验\n\n1. 以相同音视频及长任务测试 GPT‑6.3 Astra，记录真实可用性、权限提醒、人工干预与总成本。\n2. 对图像、视频与 SVG 工件分别核对开放状态、许可、编辑导出和跨场景一致性。\n3. 用目标地区、语言、硬件和真实任务复核 Agent、语音、机器人及科学结果；保留独立对照。\n4. 对研究型 Agent 同时审查搜索词和引用页；Dan Shapiro 的单题型结果须由其他团队与题型复现。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

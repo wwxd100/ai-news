@@ -60,6 +60,7 @@
 
 ## 2026-12
 
+- [2026-12-14 AI 日报（今日无重大更新；1 条工程分析、1 条补录）](daily/2026-12/2026-12-14.md) · [English](en/daily/2026-12/2026-12-14.md) · [HTML](daily/2026-12/2026-12-14.html)
 - [2026-12-13 AI 日报（今日无重大更新；2 条补录）](daily/2026-12/2026-12-13.md) · [English](en/daily/2026-12/2026-12-13.md) · [HTML](daily/2026-12/2026-12-13.html)
 - [2026-12-12 AI 日报（5 条动态，含 1 条补录）](daily/2026-12/2026-12-12.md) · [English](en/daily/2026-12/2026-12-12.md) · [HTML](daily/2026-12/2026-12-12.html)
 - [2026-12-11 AI 日报（7 条一手动态，延迟发布）](daily/2026-12/2026-12-11.md) · [English](en/daily/2026-12/2026-12-11.md) · [HTML](daily/2026-12/2026-12-11.html)
@@ -108,6 +109,7 @@
 
 ## 周报
 
+- [2026-W50 AI 周报（12-07 至 12-13）](weekly/2026-W50.md) · [English](en/weekly/2026-W50.md) · [HTML](weekly/2026-W50.html)
 - [2026-W49 AI 周报（11-30 至 12-06）](weekly/2026-W49.md) · [English](en/weekly/2026-W49.md) · [HTML](weekly/2026-W49.html)
 - [2026-W48 AI 周报（11-23 至 11-29）](weekly/2026-W48.md) · [English](en/weekly/2026-W48.md) · [HTML](weekly/2026-W48.html)
 - [2026-W47 AI 周报（11-16 至 11-22）](weekly/2026-W47.md) · [English](en/weekly/2026-W47.md) · [HTML](weekly/2026-W47.html)

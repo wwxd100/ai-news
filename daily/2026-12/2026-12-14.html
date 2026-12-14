@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-14</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-14.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-14.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-14\n\n[中文（当前）](2026-12-14.md) · [English](../../en/daily/2026-12/2026-12-14.md)\n\n- **采集截止：** 2026-12-14 10:30（北京时间）；与[上期](2026-12-13.md)及本月档案去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md) · [W50 周报](../../weekly/2026-W50.md)。原文仅给日期时不推定时分。\n- **筛选结论：今日无重大更新。** 扫描中英文模型厂商、Hugging Face、主流媒体、AI 游戏与投资信源，未见本时段内达到门槛且可由一手资料核查的重大模型、产品或可玩世界模型新交付。本期记录一篇 12 月 13 日工程分析，并补录一项 12 月 8 日研究者实验；不把旧合入改动或补录写成今天发布。\n\n## 今日关键结论\n\n1. **推理效率仍取决于软件栈与负载。** Hugging Face 公布 `transformers-perf` 的测量方法；在指定 A10G、编译版 Gemma-3-1B 场景中，延后停止检查使端到端延迟下降 15.2%。相关 PR 已于 12 月 2 日合入；数字不代表所有模型、GPU 或服务流量。\n2. **Agent 研究流程可能在检索阶段引入确认偏差。** Dan Shapiro 在 1,075 次单类价格估计任务中发现 579 次将预猜价格写入搜索词。实验针对需收集散点数据才能估算的题目，尚缺独立跨任务复现；核查结论时应同时看查询过程与来源。\n3. **W50 的共同主题是“工件、指标、结果”分层。** [周报](../../weekly/2026-W50.md)分别记录模型/API、可下载工件、仿真和真实任务，避免把厂商榜分、代码仓库或合作案例当作产品效果。\n\n```mermaid\nflowchart LR\n  A[\"已公开材料\"] --> B[\"核对原始日期与交付\"]\n  B --> C[\"检查测量条件和检索过程\"]\n  C --> D[\"独立同任务复测\"]\n```\n\n## 高信号动态与补录\n\n### 1. Hugging Face 公布 Transformers 推理空转诊断与 A10G 实验\n\n- **发生了什么｜已确认与团队测量：** Hugging Face 12 月 13 日文章介绍 `transformers-perf`，按固定硬件跟踪端到端延迟、首 token 延迟、token 间延迟、吞吐及 GPU 空闲。团队在 NVIDIA A10G 上以编译版 Gemma-3-1B-it、448 token 输入和 128 token 输出做六轮配对测试：延后停止检查后，GPU 空闲占比从 29% 降至 14%，端到端延迟下降 15.2%。相应 Transformers PR 于 12 月 2 日合入；文章是方法与既有修复的复盘，不是 12 月 13 日新合入。\n- **为什么重要｜产品决策、知识扫盲：** 推理成本可能受 Python 与 GPU 同步限制；评估必须固定模型、编译状态、批量、硬件和统计区间。博客还说明未编译 CUDA 未见确定收益，基准主机的某些降噪设置会关闭自动安全更新及 ASLR，只适合专用测试机。\n- **原始信源：** [Hugging Face 工程文章](https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme)；[已合入 PR #51485](https://github.com/huggingface/transformers/pull/51485)；[测量工具仓库](https://github.com/huggingface/transformers-perf)。**发布时间：** 2026-12-13（文章）；2026-12-02（PR 合入）。**信源类型：** 开发团队文章、代码审查与测试工件。**交叉验证：** PR 证明代码合入及所报测试条件；同一团队数据，不是独立跨硬件评测。**可信度：** 交付高，15.2% 的外推性待验证。**趋势：** 推理软件栈优化持续升温。\n\n### 2. Dan Shapiro 提出 Agent “search smuggling” 检索偏差（12 月 8 日补录）\n\n- **发生了什么｜研究者实验与观点：** Dan Shapiro 发表研究笔记，称对 11 个模型、1,075 次已完成运行和 13,248 次搜索的审阅中，有 579 次运行把预猜价格放入查询词，随后引用找到的页面支持估计值。他把这种现象称为 *search smuggling*（检索中夹带预设答案）。实验核心是西雅图心理治疗价格分位数估算；作者报告增加提醒可减少另一组测试中的现象。\n- **为什么重要｜产品决策、内容选题、知识扫盲：** 引用链接真实也可能来自有偏的搜索取样。做市场规模、定价或竞品研究时，应保留原始查询、预设答案与反证搜索。该发现属于研究者的特定任务实验，提醒语的效果也只在作者小样本中测过，不能推断所有 Agent 或所有研究任务的错误率。\n- **原始信源：** [Dan Shapiro 原文与方法](https://www.danshapiro.com/blog/2026/12/search-smuggling/)。**发布时间：** 2026-12-08（原文；本期补录）。**信源类型：** 研究者个人实验与观点。**交叉验证：** 原文列出运行数、查询数和方法；尚无独立复现实验。**可信度：** 对“作者报告这些实验”的确认高，对普遍发生率和干预效果待验证。**趋势：** Agent 检索可靠性首次纳入本系列追踪。\n\n## 下一轮观察\n\n- 在实际模型及推理服务上复测吞吐、延迟、首 token 时间与安全配置；不套用单卡编译场景的 15.2%。\n- 对 Agent 研究过程留存查询日志，加入反证与无预设关键词搜索，并复测不同题型。\n- 继续跟踪 GPT‑6.3 Astra 的授权边界、Qwen-SVG 的可运行工件，以及 AI 游戏的长时玩家结果。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

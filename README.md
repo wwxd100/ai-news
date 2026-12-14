@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>Source-verified global AI industry briefings for product decisions and editorial planning<br>with investment monitoring and technical context as additional lenses</p>
 <p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
-<p><a href="en/daily/2026-12/2026-12-13.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W49.md">Read W49</a> · <a href="en/INDEX.md">Browse the archive</a></p>
+<p><a href="en/daily/2026-12/2026-12-14.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W50.md">Read W50</a> · <a href="en/INDEX.md">Browse the archive</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 ## Current key trends
 
-**Latest edition:** [December 13](en/daily/2026-12/2026-12-13.md) finds no major new update and catches up on Midjourney V9 and Meta's Brain Perception Decoder, with their original publication dates and delivery limits. The [December 12 brief](en/daily/2026-12/2026-12-12.md) covers GPT‑6.3 Astra and four other developments.
+**Latest edition:** [December 14](en/daily/2026-12/2026-12-14.md) finds no major new update. It reviews a Hugging Face latency study published December 13 and catches up on a single-researcher agent search-bias experiment published December 8. The [W50 review](en/weekly/2026-W50.md) separates product delivery from benchmark, simulation and research evidence.
 
 1. **Policy boundaries now affect model supply chains, not only app access.** The [US Federal Register's DeepSeek order](en/daily/2026-10/2026-10-21.md) applies to federal civilian procurement and IT systems, including specified third-party implementations; it is not a universal US private-use ban. Check the July signature and October publication timeline.
 2. **Model competition is shifting from announcements to cost per completed task.** [GPT-6.1 Terra](en/daily/2026-10/2026-10-27.md) adds a lower-priced visual/computer-use option, but its strong benchmark figures are vendor-reported. [MiniMax M3.1 Flash weights](en/daily/2026-10/2026-10-24.md) are downloadable under a community license requiring attribution and authorization above $20 million annual revenue. Compare licenses, hardware, quality, retries, and end-to-end cost.
@@ -47,6 +47,8 @@ flowchart LR
 
 ## Historical content
 
+- [2026-12-14 AI Daily Brief (no major update; one engineering analysis and one catch-up)](en/daily/2026-12/2026-12-14.md) · [中文](daily/2026-12/2026-12-14.md)
+- [2026-W50 Weekly Brief](en/weekly/2026-W50.md) · [中文](weekly/2026-W50.md)
 - [2026-12-13 AI Daily Brief (no major update; two catch-ups)](en/daily/2026-12/2026-12-13.md) · [中文](daily/2026-12/2026-12-13.md)
 - [2026-12-12 AI Daily Brief (five developments; one catch-up)](en/daily/2026-12/2026-12-12.md) · [中文](daily/2026-12/2026-12-12.md)
 - [2026-12-11 AI Daily Brief (seven primary-source developments; published late)](en/daily/2026-12/2026-12-11.md) · [中文](daily/2026-12/2026-12-11.md)

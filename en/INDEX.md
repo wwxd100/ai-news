@@ -6,6 +6,7 @@
 
 ### December
 
+- [2026-12-14 AI Daily Brief (no major update; engineering analysis and catch-up)](daily/2026-12/2026-12-14.md) · [HTML](daily/2026-12/2026-12-14.html) · [中文](../daily/2026-12/2026-12-14.md)
 - [2026-12-13 AI Daily Brief (no major update; two catch-ups)](daily/2026-12/2026-12-13.md) · [HTML](daily/2026-12/2026-12-13.html) · [中文](../daily/2026-12/2026-12-13.md)
 - [2026-12-12 AI Daily Brief (five developments; one catch-up)](daily/2026-12/2026-12-12.md) · [HTML](daily/2026-12/2026-12-12.html) · [中文](../daily/2026-12/2026-12-12.md)
 - [2026-12-11 AI Daily Brief (seven primary-source developments; published late)](daily/2026-12/2026-12-11.md) · [HTML](daily/2026-12/2026-12-11.html) · [中文](../daily/2026-12/2026-12-11.md)
@@ -54,6 +55,7 @@
 
 ### Period reviews
 
+- [2026-W50 Weekly Brief](weekly/2026-W50.md) · [HTML](weekly/2026-W50.html) · [中文](../weekly/2026-W50.md)
 - [2026-W49 Weekly Brief](weekly/2026-W49.md) · [HTML](weekly/2026-W49.html) · [中文](../weekly/2026-W49.md)
 - [2026-11 Monthly Briefing](monthly/2026-11.md) · [HTML](monthly/2026-11.html) · [中文](../monthly/2026-11.md)
 - [2026-W48 Weekly Brief](weekly/2026-W48.md) · [HTML](weekly/2026-W48.html) · [中文](../weekly/2026-W48.md)

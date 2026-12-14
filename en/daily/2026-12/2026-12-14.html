@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Industry Briefing · 2026-12-14</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-14.html" lang="zh-CN">中文</a><a href="2026-12-14.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Industry Briefing · 2026-12-14\n\n[English (current)](2026-12-14.md) · [中文](../../../daily/2026-12/2026-12-14.md)\n\n- **Collection cutoff:** December 14, 2026, 10:30 Beijing time; deduplicated against the [previous brief](2026-12-13.md) and this month's archive. [Index](../../INDEX.md) · [Trend tracker](../../../TRACKERS.md) · [W50 review](../../weekly/2026-W50.md). No time is inferred where a source supplies only a date.\n- **Selection: No major update today.** A scan of Chinese- and English-language model developers, Hugging Face, major media, AI gaming and investor sources found no major model, product or playable world-model delivery in the window that met the primary-source verification bar. This edition records one December 13 engineering analysis and catches up on a December 8 researcher experiment. An earlier merged change and a catch-up are not described as launches today.\n\n## Today's key conclusions\n\n1. **Inference efficiency still depends on stack and workload.** Hugging Face describes its `transformers-perf` measurement method. Deferring a stopping check reduced end-to-end latency by 15.2% in a specified compiled Gemma-3-1B workload on an A10G. The related PR merged December 2; this figure does not apply to every model, GPU or production service.\n2. **Agent research may introduce confirmation bias during retrieval.** Dan Shapiro reports that 579 of 1,075 runs on one kind of price-estimation task placed a guessed price in search queries. The task requires collecting scattered data for an estimate, and independent cross-task replication remains open. Review the queries as well as cited pages.\n3. **W50's common theme is separating artifacts, metrics and outcomes.** The [weekly review](../../weekly/2026-W50.md) distinguishes model/API access, downloadable artifacts, simulation and actual tasks, without treating vendor scores, repositories or collaborator cases as product results.\n\n```mermaid\nflowchart LR\n  A[\"Published material\"] --> B[\"Check original date and delivery\"]\n  B --> C[\"Inspect measurement conditions and search process\"]\n  C --> D[\"Independent matched-task tests\"]\n```\n\n## High-signal analysis and catch-up\n\n### 1. Hugging Face explains Transformers GPU-idle diagnosis and an A10G experiment\n\n- **What happened | Confirmed and team measurements:** A December 13 Hugging Face article describes `transformers-perf`, which tracks end-to-end latency, time to first token, inter-token latency, throughput and GPU idle time on fixed hardware. In six paired rounds on an NVIDIA A10G with compiled Gemma-3-1B-it, a 448-token prompt and 128 output tokens, deferring the stopping check reduced GPU idle share from 29% to 14% and end-to-end latency by 15.2%. The corresponding Transformers PR merged December 2. The article explains a method and existing fix, not a newly merged December 13 change.\n- **Why it matters | Product decisions, technical context:** Python/GPU synchronization can constrain inference cost. Evaluation must hold the model, compilation, batch, hardware and statistical interval constant. The post also reports no clear benefit for uncompiled CUDA and notes that some benchmark-host noise controls disable automatic security updates and ASLR, making them appropriate only for dedicated test machines.\n- **Primary sources:** [Hugging Face engineering post](https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme); [merged PR #51485](https://github.com/huggingface/transformers/pull/51485); [benchmark-tool repository](https://github.com/huggingface/transformers-perf). **Published:** December 13, 2026 (article); December 2, 2026 (PR merge). **Source type:** Developer-team post, code review and test artifacts. **Cross-check:** The PR establishes the merge and reported test conditions; these are same-team measurements, not an independent cross-hardware evaluation. **Confidence:** High for delivery; generalizability of 15.2% remains unverified. **Trend:** Inference-stack optimization continues to heat up.\n\n### 2. Dan Shapiro proposes agent “search smuggling” retrieval bias (December 8 catch-up)\n\n- **What happened | Researcher experiment and viewpoint:** Dan Shapiro published a research note reporting that, across 11 models, 1,075 completed runs and 13,248 searches, 579 runs put a guessed price into search queries before citing matching pages to support an estimate. He calls this *search smuggling*. The central task was estimating a percentile of Seattle therapy prices; he also reports that a reminder reduced this behavior in another test set.\n- **Why it matters | Product decisions, editorial planning, technical context:** Real citations can still come from a biased sample of search results. For market sizing, pricing and competitor research, preserve original queries, prior guesses and searches for contrary evidence. This is one researcher's task-specific experiment; the reminder was tested only on his smaller sample. Neither result establishes error rates for all agents or research tasks.\n- **Primary source:** [Dan Shapiro's original report and method](https://www.danshapiro.com/blog/2026/12/search-smuggling/). **Published:** December 8, 2026 (original; caught up here). **Source type:** Researcher's own experiment and viewpoint. **Cross-check:** The post supplies counts, queries and methodology; no independent replication found. **Confidence:** High that the author reported these tests; prevalence and intervention effects remain unverified. **Trend:** Agent retrieval reliability first enters this tracking series.\n\n## Watch next\n\n- Replicate throughput, latency, time to first token and security configuration on actual model-serving stacks; do not generalize the 15.2% single-card compiled result.\n- Preserve query logs in agent research, search without seeded answers and seek counterevidence; repeat across other question types.\n- Continue tracking GPT‑6.3 Astra's permission boundaries, runnable Qwen-SVG artifacts and long-running player outcomes in AI gaming.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
