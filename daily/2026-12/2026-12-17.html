@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-17</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-17.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-17.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-17\n\n[中文（当前）](2026-12-17.md) · [English](../../en/daily/2026-12/2026-12-17.md)\n\n- **采集截止：** 2026-12-17 10:30（北京时间）；与[上期](2026-12-16.md)去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md)。来源未注明时分则只写日期。\n- **筛选：** 7 条 12 月 16 日动态、1 条 12 月 15 日补录。优先官方材料；多篇同公司文章不等于独立交叉验证。模型规格、实际开放、基准成绩和商业效果分别标注。\n\n## 今日关键结论\n\n1. **多模态创作竞争转向可编辑长片段和分发入口。** Meta Muse Video 2 支持 30 秒单片段及多场景拼接；PixVerse V7 声称单次最长 60 秒，并接入 ChatGPT 插件。制作验收应比较跨镜头角色连续性、局部修改、总成本，而非只看演示时长。\n2. **实时语音模型开始分层。** Gemini Live 1 面向生产级语音 Agent，Duplex 1 面向可同时听、看、说的交互；两者开放入口相近但语言能力定位不同，应测打断、延迟、完成率与长会话费用。\n3. **安全能力与访问控制同步收紧。** Gemini Titanium 仅向经审查的 Fairwind Beacon 合作伙伴开放；美国四州起诉 AI 公司并请求独立评估及限制高风险模型开发。诉讼是主张，不是法院认定或生效禁令。\n4. **中国视频模型需要把“已列规格”与“可用”分开。** BytePlus 已列出 Seedance 2.6/Flash 的模型 ID、时长与分辨率，但官方教程仍称在线试用及 API 即将开放。待实际账户测试确认。\n\n```mermaid\nflowchart LR\n  A[\"官方规格与发布\"] --> B[\"账号可用性\"]\n  B --> C[\"同任务质量、返工与成本\"]\n  C --> D[\"产品与内容判断\"]\n```\n\n## 高信号动态\n\n### 1. Meta 推出 Muse Video 2 与 Muse Image 2\n\n- **发生了什么｜已确认发布、效果为厂商主张：** Meta 称 Muse Video 2 可生成最长 30 秒带同步音频的单片段，也可按场景生成并拼接较长叙事；支持视频续写、参考图/视频与关键帧局部修改。Muse Image 2 同步用于图像生成与编辑。入口包括 Muse、Meta 应用与 Meta Model API，具体功能依入口而异。\n- **为什么重要｜产品决策、内容选题：** 创作流程从单片生成扩展到多轮修改与应用内分发；重点测跨场景人物、动作和音画连续性。视频创作工具不等于可玩世界模型。\n- **原始信源：** [Meta 公告](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)。**发布时间：** 2026-12-16。**信源类型：** 公司产品公告。**交叉验证：** 官方材料可核实规格与渠道，未见独立成片质量测评。**可信度：** 发布高、质量与开放范围待实测。**趋势：** 可编辑多模态制作持续升温。\n\n### 2. Google 发布 Gemini Live 1 与 Gemini Live Duplex 1\n\n- **发生了什么｜已确认发布、基准为厂商引用：** Gemini Live 1 面向全球语音 Agent，Google 称支持 70 多种语言、2000 多种声音；Duplex 1 主打同时听、看、说，主要针对英语。两款可在 AI Studio 与 Live Interactions API 尝试，Live 1 也在 Gemini 移动端推出。Google 公布两者缓存输入 token 95% 折扣，兼容性及价格须按入口核对。\n- **为什么重要｜产品决策、技术背景梳理：** 全双工交互可能减少轮流说话的等待；应在真实多语任务中测打断、误触发、端到端延迟、完成率和缓存命中率。榜单名次不能代替独立业务实测。\n- **原始信源：** [Google DeepMind 公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)。**发布时间：** 2026-12-16。**信源类型：** 公司模型公告。**交叉验证：** 文内链接模型卡及第三方榜单，但性能描述来自发布方选取；未做独立账户测试。**可信度：** 发布高、任务效果待验证。**趋势：** 实时多模态 Agent 持续升温。\n\n### 3. Google Gemini Titanium 通过受限层级开放网络安全能力\n\n- **发生了什么｜已确认发布、性能为厂商主张：** Google 宣布网络安全专用模型 Gemini Titanium，只向经审查的 Fairwind Beacon 合作伙伴开放，并逐步用于 CodeMender 和 Wiz Red Agent。Google 称 Chromium 测试发现 140 个此前未知漏洞；外部早期测试团队报告逾 100 个零日漏洞，均需按负责任披露流程处理。标价每百万输入/输出 token 6/30 美元。\n- **为什么重要｜产品决策、投资观察：** 高能力安全模型的商业化与用途控制同时出现；应核查漏洞有效性、修复结果、授权边界和真实成本，不把厂商测试外推到一般软件仓库。\n- **原始信源：** [Google 公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)；[9to5Google 报道](https://9to5google.com/2026/12/16/gemini-titanium/)。**发布时间：** 2026-12-16。**信源类型：** 公司公告、科技媒体。**交叉验证：** 媒体确认受限发布；漏洞数量与性能主要依赖 Google 及合作方报告。**可信度：** 发布高、效果待独立验证。**趋势：** 高能力模型的分级访问持续升温。\n\n### 4. BytePlus 列出 Seedance 2.6 和 2.6 Flash，试用与 API 尚待开放\n\n- **发生了什么｜已确认规格披露、可用性待验证：** BytePlus 模型页列出 Seedance 2.6 和 Flash 的模型 ID、多模态参考输入、编辑与续写、4–30 秒输出；标准版列 720p/1080p/4K，Flash 列 720p/1080p。官方教程于 12 月 16 日更新，明确写在线试用和 API 接入“即将开放”。模型页的按钮或 API 路径不能证明已向一般账户开放。\n- **为什么重要｜产品决策、内容选题：** 用同一剧本与素材比较高动作场景、角色连续性及 4K 成本；暂不把规格表当生产可用承诺。\n- **原始信源：** [BytePlus 标准版模型页](https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6)、[Flash 模型页](https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash)、[官方教程](https://docs.byteplus.com/th/docs/modelark/seedance-2-5?redirect=1)。**发布时间：** 模型 ID 标注 2026-12-15；教程更新 2026-12-16。**信源类型：** 公司模型目录及技术文档。**交叉验证：** 同一公司资料互证规格，开放状态依教程，未做账户实测。**可信度：** 规格高、实际可用性待验证。**趋势：** 视频模型候选首次出现，交付待验证。\n\n### 5. PixVerse V7 进入 ChatGPT 插件（含 12 月 15 日模型发布补录）\n\n- **发生了什么｜已确认发布、性能为厂商主张：** PixVerse 于 12 月 15 日推出 V7，称 beta 模式可单次生成最长 60 秒带原生音频视频，并支持 0.1 秒粒度时间指令及多参考素材；12 月 16 日宣布升级 ChatGPT 插件，让用户在同一对话里规划、生成和做基础编辑。公司称 V7 已在自有应用及 API 平台提供。其成本与质量优势属厂商测试，榜单为第三方偏好投票口径。\n- **为什么重要｜产品决策、内容选题：** 与 Flow、Muse、可灵在相同镜头任务比较真实可用率、重试、文本及商品一致性；插件入口不代表 OpenAI 对模型质量的背书。\n- **原始信源：** [PixVerse V7 发布](https://pixverse.ai/en/blog/pixverse-unveils-v7)、[插件更新](https://pixverse.ai/en/blog/pixverse-upgrades-chatgpt-plugin-with-v7)。**发布时间：** 2026-12-15（模型）、12-16（插件）。**信源类型：** 公司产品公告。**交叉验证：** 两篇同公司资料互证产品路径，不构成独立质量验证。**可信度：** 发布高、成片与成本待实测。**趋势：** 创作工具与对话入口持续升温；模型发布补录。\n\n### 6. 美国四州就高风险 AI 起诉多家模型公司\n\n- **发生了什么｜已确认诉讼、指控未获裁定：** 罗德岛、新墨西哥、肯塔基和新罕布什尔州总检察长在联邦法院起诉多家美国及中国 AI 公司，并请求法院要求独立安全评估、限制其所称高风险模型的训练与发布。诉状中的事故描述是原告指控；申请的临时禁令尚不是生效禁令。\n- **为什么重要｜投资观察、产品决策：** 若法院支持，模型开发与发布流程可能增加第三方审查和信息披露；应追踪案号、后续命令、适用对象和上诉，而非依据诉状判断责任成立。\n- **原始信源：** [罗德岛州总检察长公告](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent)、[法院诉状](https://riag.ri.gov/media/9586/download)、[美联社报道](https://apnews.com/article/c04a27399f3094ae1889776549b9e252)。**发布时间：** 2026-12-16。**信源类型：** 政府公告、法院文件、主流媒体。**交叉验证：** 文件与媒体独立确认立案及请求；指控真实性未由法院认定。**可信度：** 立案高、事实指控待审理。**趋势：** 外部安全审查诉求持续升温。\n\n### 7. Gemini Notebook 测试沉浸式 Audio Overviews\n\n- **发生了什么｜已确认发布、普及尚未完成：** Google 宣布 Audio Overviews 的沉浸式 beta 形态，可按资料生成含音乐、音效、多说话者、语言及口音的音频；网页和移动端将在未来数周向符合条件的成年消费者、Workspace 和教育账户逐步开放。Google 自报累计生成逾 2.5 亿份 Audio Overviews，非新功能使用量。\n- **为什么重要｜内容选题、产品决策：** 资料到音频的包装更适合课程与研究传播，但要检验引文准确性、版权、叙事节奏和多语效果。\n- **原始信源：** [Google 公告](https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/)。**发布时间：** 2026-12-16。**信源类型：** 公司产品公告。**交叉验证：** 官方可核实功能及计划范围，无独立质量与开放率数据。**可信度：** 公告高、使用效果待验证。**趋势：** 资料驱动音频制作持续升温。\n\n### 8. Google 宣布学校与家长可选择无 AI 功能的搜索界面\n\n- **发生了什么｜已确认计划、尚未全面落地：** Google 表示在与美国 FTC 达成协议后，未来数月将让全球 K-12 学校管理员与家长选择不含 AI Overviews、AI Mode 和 Lens 的 Search 版本，同时保留网页、图片、视频、新闻和图书标签。\n- **为什么重要｜产品决策、知识扫盲：** 教育场景中的 AI 默认值与退出机制成为产品设计约束；实际覆盖、操作成本及协议要求仍需查看实施情况。\n- **原始信源：** [Google 公告](https://blog.google/products-and-platforms/products/education/ai-products-controls/)。**发布时间：** 2026-12-16。**信源类型：** 公司政策/产品公告。**交叉验证：** 与 FTC 协议的范围在发布方材料中陈述，功能上线与学校采用尚待验证。**可信度：** 计划高、实施待验证。**趋势：** AI 使用控制持续升温。\n\n## 后续观察\n\n- 用同一多镜头剧本对比 Muse、PixVerse、Flow、Seedance 的可用率、修改成本和成片质量；BytePlus 新型号先核实账户可用性。\n- 对 Gemini Live 两款分别测中英交互、打断与多任务完成；对 Titanium 只观察授权用户可公开的评测与漏洞修复。\n- 追踪四州诉讼的法院命令；新闻报道、诉状主张与法院认定保持分离。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
