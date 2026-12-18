@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-18</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-18.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-18.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-18\n\n[中文（当前）](2026-12-18.md) · [English](../../en/daily/2026-12/2026-12-18.md)\n\n- **采集截止：** 2026-12-18 10:30（北京时间）；与[上期](2026-12-17.md)去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md)。来源只标日期时不推测具体时分。\n- **筛选：** 3 条 12 月 17 日发布，1 条 12 月 16 日补录。科研猜想、资助决定、模型上线及设备接口研究预览分别判断；数量较少，不以转述凑满 20 条。\n\n## 今日关键结论\n\n1. **科学 Agent 的瓶颈转向可复核的实验。** Anthropic 公布数百条经筛选的生物学猜想及最高 1 亿美元资助计划；Google.org 为九家科研机构提供资金、算力与模型以做实验验证。前者的猜想不是已确认发现，后者的资助也不是实验结果。\n2. **专业图像生产更重视可控编辑和成套交付。** 腾讯云已列出 Hy-Image-3.5 正式模型 ID，并说明组图、透明背景和多轮编辑能力。效果与实际账单仍须用同任务素材测试；它是图像模型，不是 Agent 或可玩世界模型。\n3. **物理设备的 Agent 接口仍处研究预览阶段。** Anthropic、Arm 和 HHMI Janelia 推进 Model Hardware Standard，强调设备级安全限制；开放源码与广泛兼容尚属后续计划。\n\n## 高信号动态\n\n### 1. Anthropic 公布 Claude Conjectures 生物学猜想目录和资助计划\n\n- **发生了什么｜已确认项目发布，科学结论待实验：** Anthropic 称其研究人员与 Claude Agent 从公共基因组及蛋白质数据生成数万条候选线索，人工筛选后公开数百条 Claude Conjectures，并设最高 1 亿美元研究资助。公司明确定义这些为有证据支持、但尚未经实验证实的猜想；其自有实验室报告四项初步支持证据，仍非广泛独立复现。\n- **为什么重要｜产品决策、投资观察、技术背景梳理：** 科研 Agent 可扩大提出可检验问题的速度，真正价值取决于实验命中率、独立复现、成本与可追溯数据。不要把候选数量写成发现数量。\n- **原始信源：** [Anthropic 项目公告](https://www.anthropic.com/conjectures)。**发布时间：** 2026-12-17。**信源类型：** 公司科研公告。**交叉验证：** 公告与目录同属发布方；未见独立实验复核整体猜想质量。**可信度：** 项目及资助公告高，科学猜想待验证。**趋势：** 科学 Agent 从生成假设走向实验验证，持续升温。\n\n### 2. Google.org 设研究资助计划，支持九家机构验证 AI 生成假设\n\n- **发生了什么｜已确认资助公告，研究成果待验证：** Google.org 宣布向九家科研机构提供资金、算力与先进模型访问，帮助其在实体实验室检验 AI 生成的科学假设；列出的方向包括癌症、作物病害与罕见疾病。公告没有证明这些假设已经得到实验确认。\n- **为什么重要｜投资观察、产品决策、技术背景梳理：** 模型公司开始把实验资源接到假设生成之后。对科学产品应追踪实验设计、阳性与阴性结果、独立重复及单位有效发现成本，而非只统计生成量。\n- **原始信源：** [Google.org 公告](https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/)。**发布时间：** 2026-12-17。**信源类型：** 公司及基金项目公告。**交叉验证：** 与 Anthropic 的计划相互说明行业关注方向，但不是同一项目的独立验证；九家机构及资助内容目前依 Google 披露。**可信度：** 计划公布高，科研结果待验证。**趋势：** AI 辅助科研的湿实验验证持续升温。\n\n### 3. 腾讯云列出 Hy-Image-3.5 正式模型\n\n- **发生了什么｜已确认型号上线，质量为厂商主张：** 腾讯云 TokenHub 模型页及模型列表已列出 `hy-image-v3.5`，与 `hy-image-v3.5-preview` 区分。官方称新版本支持文生图、图生图、组图生成、透明背景及多轮局部编辑；默认并发数列为 5。外部报道将发布追溯至 12 月 17 日。模型页列出的单价为每百万 token 10 元，不能直接换算成每张成图实际费用。\n- **为什么重要｜产品决策、内容选题：** 对游戏及互动内容素材，可测试角色一致性、透明资产边缘、局部修改对非编辑区域的影响及完整工作流成本。厂商质量描述不能代替盲测，图像模型也不等于自主 Agent。\n- **原始信源：** [腾讯云模型页](https://cloud.tencent.com/tokenhub/hy-image-v3.5)、[腾讯云模型列表](https://cloud.tencent.com/document/product/1823/130051)；[IT 之家发布报道](https://www.ithome.com/1/043/296.htm)。**发布时间：** 2026-12-17（报道）；官方动态页未标具体时分。**信源类型：** 公司模型目录、科技媒体。**交叉验证：** 媒体独立确认发布，功能和价格以腾讯云页面为准；尚无独立质量或实际账单测试。**可信度：** 型号及目录高，效果待验证。**趋势：** 可编辑图像生产持续升温，正式型号首次记录。\n\n### 4. Anthropic 与 Arm 推进 Model Hardware Standard（12 月 16 日补录）\n\n- **发生了什么｜已确认研究预览，生态采用待验证：** Anthropic 称与 Arm、HHMI Janelia 合作扩展 Model Hardware Standard（MHS），让 AI Agent 通过单一接口操作不同物理设备，同时按设备设定安全限制。MHS 当前为研究预览；开源发布是筹备中的后续步骤。AWS 正在 Strands Agents 添加支持，Oracle 正在探索用途，成熟度不同。\n- **为什么重要｜产品决策、投资观察、技术背景梳理：** 设备接口标准可能降低实验室和工业 Agent 集成成本，但须分别验证权限边界、失效保护、设备兼容与现场收益。它是 Agent 与硬件的协议层，不是机器人基础模型，更不是游戏世界模型。\n- **原始信源：** [Anthropic 公告](https://www.anthropic.com/news/model-hardware-standard-arm)。**发布时间：** 2026-12-16（补录）。**信源类型：** 公司技术及合作公告。**交叉验证：** 合作与状态依发布方披露，尚未独立验证多设备互通与安全效果。**可信度：** 研究预览高，广泛采用待验证。**趋势：** 具身 Agent 工具层首次记录，落地待验证。\n\n## 后续观察\n\n- 追踪 Claude Conjectures 的公开实验结果、负结果和独立复现；Google.org 九家机构的实际实验进度另行跟踪。\n- 以同一角色与场景素材比较 Hy-Image-3.5 与现有图像工具的可编辑性、出图合格率和真实费用。\n- 待 MHS 公开规范与实现后检查安全边界和多厂商设备接入；不要把研究预览计作规模化部署。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
