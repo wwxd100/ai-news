@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Industry Briefing · 2026-12-20</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-20.html" lang="zh-CN">中文</a><a href="2026-12-20.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Industry Briefing · 2026-12-20\n\n[English (current)](2026-12-20.md) · [中文](../../../daily/2026-12/2026-12-20.md)\n\n- **Collection cutoff:** December 20, 2026, 10:45 Beijing time; deduplicated against the [previous edition](2026-12-19.md). [Index](../../INDEX.md) · [Trend tracker](../../../TRACKERS.md). No publication time is invented for date-only sources.\n- **Selection:** One major December 18 model-release catch-up and one December 19 developer event. No other major update met the inclusion threshold today; Gemini Helium and Muse Glimmer 1.5 from the December 19 edition are not counted again.\n\n## Today's key conclusions\n\n1. **Real-time voice agents are beginning to process continuous visuals.** GPT‑Live‑1.2 processes camera or phone-screen video while speaking. Its video and audio-only Quip variants, ChatGPT plan access and API charges must be checked separately.\n2. **An AI gaming challenge is not a world-model validation.** OpenAI's Astra Worlds seeks playable-world demos and shows a developer-content direction. A three-minute video cannot establish sustained playability, persistent state or commercial results.\n\n```mermaid\nflowchart LR\n  A[\"Official releases and demos\"] --> B[\"Account-level access\"]\n  B --> C[\"Continuous interaction, latency and cost tests\"]\n```\n\n## High-signal developments\n\n### 1. OpenAI releases GPT‑Live‑1.2 with full-duplex video (December 18 catch-up)\n\n- **What happened | Confirmed release; quality metrics are vendor evaluations:** OpenAI's system card confirms that GPT‑Live‑1.2 processes live camera or phone-screen video while listening and speaking; GPT‑Live‑1.2 Quip is audio-only. Plus, Pro, Business and Enterprise accounts use the model for ChatGPT/Codex voice; video and screen sharing in iOS/Android depend on account access. The API page lists $0.05 per active audio minute and $0.07 per video minute, with backend model and tool usage billed separately. OpenAI's voice and video benchmark results do not replace real-task testing.\n- **Why it matters | Product decisions, editorial planning:** Potential uses include live guidance, field assistance and interactive-content prototypes. Test interruptions, responses to visual changes, privacy permissions, multilingual accuracy, completion and full-session bills. A full-duplex model does not mean video is enabled on every product surface.\n- **Primary sources:** [OpenAI system card](https://deploymentsafety.openai.com/gpt-live-1-2), [API model documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2), [official developer-community announcement](https://community.openai.com/t/introducing-gpt-live-1-2-with-full-duplex-video/1439661). **Published:** December 18, 2026 (catch-up). **Source type:** Company system card, API documentation and official community. **Cross-check:** Same-company sources confirm specifications and access, not independent effectiveness; no account test was conducted. **Confidence:** High for release and listed prices; quality and access scope unverified. **Trend:** Real-time multimodal agents continue to heat up.\n\n### 2. OpenAI Developers launches the Astra Worlds playable-world challenge\n\n- **What happened | Confirmed event; submitted works unverified:** OpenAI Developers launched the 72-hour Astra Worlds challenge on December 19, inviting developers to build a playable world with GPT‑6.3 Astra and submit a public video walkthrough under three minutes. This is a community creation event, not a new world-model launch.\n- **Why it matters | Editorial planning, technical context:** The event may show how developers apply a general-purpose model to game prototypes and interactive scenes. Evaluate actual playable builds, control response, persistent state and player experience; a demonstration video is not evidence of those outcomes.\n- **Primary source:** [OpenAI developer-community event post](https://community.openai.com/t/community-challenge-build-a-playable-world-with-gpt-6-3-astra/1441068). **Published:** December 19, 2026. **Source type:** Official developer community. **Cross-check:** One official event post; no independent assessment of submissions yet. **Confidence:** High for event announcement; work quality unverified. **Trend:** AI gaming prototype content first appears; application outcomes pending verification.\n\n## What to watch\n\n- Test GPT‑Live‑1.2 in matched Chinese and English video conversations, recording permissions, latency, interruptions and total costs.\n- Test actual Astra Worlds builds when available. Keep video presentation distinct from reproducible play.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
