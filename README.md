@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>Source-verified global AI industry briefings for product decisions and editorial planning<br>with investment monitoring and technical context as additional lenses</p>
 <p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
-<p><a href="en/daily/2026-12/2026-12-22.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W51.md">Read W51</a> · <a href="en/INDEX.md">Browse the archive</a></p>
+<p><a href="en/daily/2026-12/2026-12-23.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W51.md">Read W51</a> · <a href="en/INDEX.md">Browse the archive</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 ## Current key trends
 
-**Latest edition:** [December 22](en/daily/2026-12/2026-12-22.md) covers Claude Opus/Sonnet 5.6, OpenAI's restricted GPT‑Ada and GPT‑6.2 Cyber access, downloadable game builds, and a catch-up on Roblox Reality's limited player preview. Vendor scores and real-world outcomes require separate checks.
+**Latest edition:** [December 23](en/daily/2026-12/2026-12-23.md) covers Kimi K3.2 Flash, execution-time agent oversight, OpenAI safety cases, cross-app workflows and a Claude-assisted science case. API/weight access, vendor tests and future delivery remain separate.
 
 1. **Policy boundaries now affect model supply chains, not only app access.** The [US Federal Register's DeepSeek order](en/daily/2026-10/2026-10-21.md) applies to federal civilian procurement and IT systems, including specified third-party implementations; it is not a universal US private-use ban. Check the July signature and October publication timeline.
 2. **Model competition is shifting from announcements to cost per completed task.** [GPT-6.1 Terra](en/daily/2026-10/2026-10-27.md) adds a lower-priced visual/computer-use option, but its strong benchmark figures are vendor-reported. [MiniMax M3.1 Flash weights](en/daily/2026-10/2026-10-24.md) are downloadable under a community license requiring attribution and authorization above $20 million annual revenue. Compare licenses, hardware, quality, retries, and end-to-end cost.
@@ -48,6 +48,7 @@ flowchart LR
 
 ## Historical content
 
+- [2026-12-23 AI Daily Brief (eight developments; one catch-up)](en/daily/2026-12/2026-12-23.md) · [中文](daily/2026-12/2026-12-23.md)
 - [2026-12-22 AI Daily Brief (seven developments, one catch-up)](en/daily/2026-12/2026-12-22.md) · [中文](daily/2026-12/2026-12-22.md)
 - [2026-12-21 AI Daily Brief (EIM1 incident and two engineering updates)](en/daily/2026-12/2026-12-21.md) · [中文](daily/2026-12/2026-12-21.md)
 - [2026-W51 Weekly Brief](en/weekly/2026-W51.md) · [中文](weekly/2026-W51.md)
