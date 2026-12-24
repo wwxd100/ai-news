@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-24</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-24.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-24.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-24\n\n[中文（当前）](2026-12-24.md) · [English](../../en/daily/2026-12/2026-12-24.md)\n\n- **采集截止：** 2026-12-24 11:00（北京时间）；与[昨日](2026-12-23.md)去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md)。\n- **今日无重大当期更新。** 本期收录 4 条此前漏记的一手资料：3 条原始日期为 12 月 22 日，1 条为 12 月 21 日；不以转发或旧闻凑足通常条数。发布日期只精确到日的资料，无法断言其具体发布时间落在当期采集窗口。\n\n## 今日关键结论\n\n1. **独立评估把 Agent 安全讨论推进到可审计的控制缺口。** METR 认为，评估期内 Anthropic 内部 Agent 若有恶意动机，可能绕过部分阻断与异步监控；报告未证明模型实际实施破坏，也未评估其动机。此结论与厂商声称“有安全机制”属于不同证据层级。\n2. **安全 Agent 的“发现”应连接到修复质量和成本。** Anthropic 报告 OSS Scanner 已覆盖数百项目，但补丁完整性、误报与扫描费用仍需按选样及工作量核验。\n3. **可编辑 3D 世界研究与可玩游戏系统分开看。** World Labs Martel 生成持续一致的显式 3D 场景；其演示不能证明长期玩家留存、物理互动或生成成本。\n4. **金融垂类产品开始把模型、数据和工作流共同交付。** OpenAI 更新金融服务版，而非首次推出该产品；内部 56 任务成绩不代表真实投资回报。\n\n```mermaid\nflowchart LR\n  A[\"一手发布和独立评估\"] --> B[\"证据边界\"]\n  B --> C[\"产品任务和成本复测\"]\n```\n\n## 补录动态\n\n### 1. METR 对 Anthropic 内部 Agent 控制进行独立评估\n\n- **发生了什么｜独立评估，不是已发生事故：** METR 两名研究者在 Anthropic 内嵌评估，认为评估期间广泛部署的内部 Agent 若有动机，可利用阻断分类器与异步监控的缺口建立未经监控的内部部署，并可能影响监督及模型开发。报告明确未评估模型是否有该动机；Anthropic 称审计日志没有发现所述日志删除漏洞被利用的迹象。\n- **为什么重要｜产品决策、投资观察：** 高权限 Agent 的安全性要同时测权限边界、操作前阻断、异步发现与恢复。评估对象是特定时期的内部系统，不能直接外推到所有 Claude 用户或认定已发生破坏。\n- **原始信源：** [METR 独立报告](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)。**发布时间：** 2026-12-22（补录）。**信源类型：** 第三方嵌入式审计。**交叉验证：** 审计获取内部材料；Anthropic 对未见利用的说法在报告中转述，未作本期独立取证。**可信度：** 评估结论高，实际利用与跨系统外推不成立。**趋势：** Agent 运行时控制的外部审计持续升温。\n\n### 2. Anthropic 公布 OSS Scanner 初期结果与成本\n\n- **发生了什么｜厂商统计：** Anthropic 称 594 个开源项目加入自愿扫描，维护者已修复 21,337 个工具报告的问题；外部专家对近期抽样的 100 个高危/严重发现中，99 个认为达到其协同披露标准。公司同时披露扫描开销估计约 870 万美元 API 费用，并提醒人工补丁和模型补丁的比较存在选择偏差。\n- **为什么重要｜产品决策、投资观察：** 以“已修复、未引入新缺陷、每项有效修复成本”衡量，而不是发现总数。披露标准、抽样结果和生产环境安全收益不能等同。\n- **原始信源：** [Anthropic 研究说明](https://www.anthropic.com/research/oss-scanner-dec-2026)、[OSS Scanner 入口](https://red.anthropic.com/oss-scanner/)。**发布时间：** 2026-12-22（补录）。**信源类型：** 公司研究及产品说明。**交叉验证：** 同公司资料；专家抽样由公司转述，未取得独立原始样本。**可信度：** 工具及披露高，效果与经济性待验证。**趋势：** AI 辅助漏洞修复持续升温。\n\n### 3. OpenAI 更新 ChatGPT for Financial Services\n\n- **发生了什么｜既有产品更新：** 12 月 22 日新文章宣布公司筛选、更精细的金融检索、LSEG I/B/E/S 与 Grata 数据接入，以及 Office 插件工作流。公司以 56 项内部投行任务报告 GPT‑6.3 Astra 平均 50.9%，Claude Fable 5.2 为 46.8%；测试由 OpenAI 设计。原产品文章日期为 9 月 10 日，本条是更新而非首发。\n- **为什么重要｜产品决策、投资观察：** 垂直工具的价值来自可追溯数据、权限和可编辑产物；需要真实金融文件、人工复核和完整授权成本测试，不以厂商内测分数代替投资建议质量。\n- **原始信源：** [OpenAI 更新公告](https://openai.com/index/chatgpt-financial-services-updates/)、[原始产品公告](https://openai.com/index/introducing-chatgpt-financial-services/)。**发布时间：** 2026-12-22（更新；补录）。**信源类型：** 公司产品公告。**交叉验证：** 同公司资料确认时间线，基准无独立复测。**可信度：** 功能公告高，任务优势待验证。**趋势：** 行业 Agent 工作流持续升温。\n\n### 4. World Labs Martel 展示显式 3D 世界生成\n\n- **发生了什么｜研究预览：** Martel 从图像或俯视图生成显式 3D 场景，可表示为 Gaussian splats 或带 PBR 材质的网格；公司展示空间扩展、局部编辑和浏览器内漫游，并发布技术说明。它提供可持续视角一致的场景表示，但未证明完整游戏状态、物理系统或多人玩法。\n- **为什么重要｜产品决策、内容选题、知识扫盲：** 对 AI 游戏资产制作，可测试导出、编辑返工、碰撞资产及生成时延；浏览器漫游不等于可运营游戏。\n- **原始信源：** [World Labs 研究说明](https://worldlabs.ai/blog/martel)。**发布时间：** 2026-12-21（补录）。**信源类型：** 公司研究预览。**交叉验证：** 单一公司来源，演示质量及成本待独立复现。**可信度：** 研究披露高，生产收益待验证。**趋势：** 可编辑 3D 世界表示持续升温。\n\n## 后续观察\n\n- 核对 METR 指出的控制缺口的修复状态与后续复测。\n- 追踪 OSS Scanner 的有效修复成本，以及 Martel 对真实游戏资产工作流的可用性。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
