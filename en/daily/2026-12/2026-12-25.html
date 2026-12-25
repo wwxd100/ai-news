@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Brief · 2026-12-25</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-25.html" lang="zh-CN">中文</a><a href="2026-12-25.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Daily Brief · 2026-12-25\n\n[English (current)](2026-12-25.md) · [中文](../../../daily/2026-12/2026-12-25.md)\n\n- **Collection cutoff:** December 25, 2026, 10:30 Beijing time; deduplicated against [yesterday](2026-12-24.md). [Index](../../INDEX.md) · [trend tracker](../../../TRACKERS.md).\n- **One major in-window product release and one December 23 research catch-up.** The Christmas period has fewer high-signal releases; older items were not used to fill a quota. A source dated only by day cannot establish its exact position within the 24-hour window.\n\n## Key conclusions\n\n1. **OpenAI has added text-to-sound generation to ChatGPT and Codex creative workflows.** Sound effects, ambience, instrumental music and scripted speech are available on paid web and desktop plans. Its help article explicitly says there is no API yet; this is not a developer-API launch.\n2. **Sound generation may reduce the steps needed for rough sound design and timed voice drafts, but it is not an editable multitrack music project.** The system card says the model makes new audio from text and takes no existing audio for editing. Sync accuracy, rework and sound consistency still need finished-project tests.\n3. **Anthropic's quantum-topology Lean library provides inspectable artifacts.** David Jordan and collaborators released formal definitions, theorems and audit tools. Lean checking and the public repository improve inspectability, while mathematical interpretation, citation accuracy and independent peer review remain open.\n\n## In-window development\n\n### 1. OpenAI launches sound generation in ChatGPT and Codex\n\n- **What happened | Confirmed product announcement:** OpenAI's developer community posted on December 24 that ChatGPT and Codex can use a purpose-built text-to-sound model for effects, ambience, instrumental music and scripted speech, with textual timing and layering instructions. The official help article says eligible paid plans have access on web and desktop worldwide, Instant does not support it, usage limits apply, and there is no API yet. The December 23 system card says the model makes new audio and does not edit existing recordings or accept audio input.\n- **Why it matters | Product decisions, editorial planning:** Game and video teams can test storyboard-to-rough-mix speed, timing error, retries and rights workflows. The announcement has no independent quality evaluation; this brief does not claim editable multitrack composition is replaced or production costs have fallen.\n- **Original sources:** [OpenAI announcement](https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015), [help article](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex), [system card](https://deploymentsafety.openai.com/sound). **Published:** Announcement December 24, 2026, 03:31 (the community page does not state a timezone); system card dated December 23. **Source type:** Company announcement, help documentation and safety disclosure. **Cross-check:** Three same-company sources support the feature and boundaries; no independent hands-on test found. **Confidence:** High for official availability claim; experience and production efficiency unverified. **Trend:** Multimodal production tools heating up; first appearance of this feature.\n\n## Research catch-up\n\n### 2. Anthropic and mathematicians publish a quantum-topology Lean library\n\n- **What happened | Public artifact, research claims awaiting review:** Anthropic published a December 23 guest post by mathematician David Jordan on a quantum-topology Lean library and tools for building, testing and auditing it, developed with Claude Opus 5.5, Opus 5.6 and Fable 5.2. The post reports 421 pinnacle entries (385 landmark theorems and formal statements of 36 open conjectures), 1,819 supporting proven theorems and about 77 million lines of Lean. Statements of open conjectures are not proofs. The post also discusses definition drift, inaccurate citations and audit limits.\n- **Why it matters | Product decisions, technical context:** Research agents should be assessed on checkable proofs, agreement between statements and literature, external replication and reuse, not line count. This is separate from the earlier Riemann Hypothesis formalization work. A public repository does not establish peer approval of every mathematical interpretation.\n- **Original sources:** [Anthropic guest post](https://www.anthropic.com/research/tools-for-a-golden-library), [library artifact](https://github.com/formal-math-library/quantum-topology/tree/4934c65). **Published:** December 23, 2026 (catch-up; time not stated). **Source type:** Research-team guest post and public code repository. **Cross-check:** The repository is an artifact of the same project, not an independent mathematical review; this brief did not rerun every proof. **Confidence:** High for publication and artifact; scope and mathematical interpretation need independent checking. **Trend:** Formalization and auditability in AI-assisted research heating up.\n\n## Watch next\n\n- Compare timing accuracy, rework and editability on matched video/game scenes; watch for a separate API release.\n- Follow independent proof reruns, definition-to-literature checks and mathematical community reviews of the quantum-topology library.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

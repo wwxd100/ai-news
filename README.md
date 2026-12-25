@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>Source-verified global AI industry briefings for product decisions and editorial planning<br>with investment monitoring and technical context as additional lenses</p>
 <p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
-<p><a href="en/daily/2026-12/2026-12-24.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W51.md">Read W51</a> · <a href="en/INDEX.md">Browse the archive</a></p>
+<p><a href="en/daily/2026-12/2026-12-25.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W51.md">Read W51</a> · <a href="en/INDEX.md">Browse the archive</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 ## Current key trends
 
-**Latest edition:** [December 24](en/daily/2026-12/2026-12-24.md) reports an independent METR audit, OSS Scanner results, a finance-workflow update and an editable 3D-world research catch-up. No major new in-window release was confirmed.
+**Latest edition:** [December 25](en/daily/2026-12/2026-12-25.md) covers OpenAI sound generation in ChatGPT/Codex and a quantum-topology Lean library catch-up. The sound tool has no API yet; the mathematical work awaits independent review.
 
 1. **Policy boundaries now affect model supply chains, not only app access.** The [US Federal Register's DeepSeek order](en/daily/2026-10/2026-10-21.md) applies to federal civilian procurement and IT systems, including specified third-party implementations; it is not a universal US private-use ban. Check the July signature and October publication timeline.
 2. **Model competition is shifting from announcements to cost per completed task.** [GPT-6.1 Terra](en/daily/2026-10/2026-10-27.md) adds a lower-priced visual/computer-use option, but its strong benchmark figures are vendor-reported. [MiniMax M3.1 Flash weights](en/daily/2026-10/2026-10-24.md) are downloadable under a community license requiring attribution and authorization above $20 million annual revenue. Compare licenses, hardware, quality, retries, and end-to-end cost.
@@ -48,6 +48,7 @@ flowchart LR
 
 ## Historical content
 
+- [2026-12-25 AI Daily Brief (sound generation; Lean research catch-up)](en/daily/2026-12/2026-12-25.md) · [中文](daily/2026-12/2026-12-25.md)
 - [2026-12-24 AI Daily Brief (no major in-window update; four catch-ups)](en/daily/2026-12/2026-12-24.md) · [中文](daily/2026-12/2026-12-24.md)
 - [2026-12-23 AI Daily Brief (eight developments; one catch-up)](en/daily/2026-12/2026-12-23.md) · [中文](daily/2026-12/2026-12-23.md)
 - [2026-12-22 AI Daily Brief (seven developments, one catch-up)](en/daily/2026-12/2026-12-22.md) · [中文](daily/2026-12/2026-12-22.md)
