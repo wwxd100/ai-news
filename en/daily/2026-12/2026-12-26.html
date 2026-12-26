@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Brief · 2026-12-26</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-26.html" lang="zh-CN">中文</a><a href="2026-12-26.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Daily Brief · 2026-12-26\n\n[English (current)](2026-12-26.md) · [中文](../../../daily/2026-12/2026-12-26.md)\n\n- **Collection cutoff:** December 26, 2026, 10:40 Beijing time; deduplicated against [yesterday](2026-12-25.md). [Index](../../INDEX.md) · [trend tracker](../../../TRACKERS.md).\n- **One current product development and one model catch-up.** The holiday period has fewer high-signal releases; older items were not used to fill a quota. A documentation update time need not be the initial availability time.\n\n## Key conclusions\n\n1. **Music-generation products now compete on reference inputs and local edits as well as one-shot tracks.** Alibaba Cloud Model Studio documents text generation, up to three audio references and music-editing API paths for HappyShrimp 2.0. Output quality, rights and rework costs still require testing.\n2. **Open-weight multimodal models continue to raise self-hosting requirements.** inclusionAI published Ling-3.3-flash weights under an MIT license with text, image and video inputs. Model-card performance figures remain vendor-reported; the claimed 1M context and large-model hardware requirements need workload tests.\n\n```mermaid\nflowchart LR\n  A[\"Official model and API releases\"] --> B[\"Matched quality, permission and cost tests\"]\n  B --> C[\"Production and deployment decisions\"]\n```\n\n## In-window development\n\n### 1. Alibaba Cloud Model Studio updates the HappyShrimp 2.0 music API\n\n- **What happened | Official documentation:** Alibaba Cloud updated its HappyShrimp 2.0 model page on December 25. It documents text-to-music, reference creation using up to three audio clips and music editing under the same `happyshrimp-2.0` model ID. Successful tasks return MP3 and WAV files and are charged per song. Region, activation requirements and prices should be checked in the actual account.\n- **Why it matters | Product decisions, editorial planning:** Game soundtracks and video teams can compare prompt-only output, reference creation and local edits on matched material, recording rights clearance, editing time, failure rates and bills. Support for reference audio does not itself grant adaptation rights to the source work.\n- **Original sources:** [Alibaba Cloud model page](https://help.aliyun.com/zh/model-studio/happyshrimp-2-0), [Alibaba Cloud API guide](https://help.aliyun.com/en/model-studio/happyshrimp-guide). **Published:** Documentation says updated December 25, 2026, 03:37:13 (page does not state a timezone); initial availability time remains unclear. **Source type:** Official product and API documentation. **Cross-check:** Two same-vendor documents agree; no account-level call or independent listening test performed. **Confidence:** High for API documentation; region access, sound quality and cost require testing. **Trend:** Editable AI audio tools heating up; first inclusion of this model version.\n\n## Catch-up development\n\n### 2. inclusionAI publishes Ling-3.3-flash open weights\n\n- **What happened | Model card and weights:** Ant Group's inclusionAI published a Ling-3.3-flash model card and weights on Hugging Face under an MIT license. The card describes a multimodal mixture-of-experts model with about 564B total parameters and 25B active per token, supporting text, image and video inputs and a stated 1M-token context. It provides SGLang and vLLM deployment paths. The intelligence-index score of 41 and other comparisons in the card are vendor-presented, not independently replicated here.\n- **Why it matters | Product decisions, investment monitoring:** Downloadable weights enable self-hosting and inspection, but memory needs, serving stack, long-context quality and total task cost need matched tests. Open weights, open source and hosted API availability are distinct claims.\n- **Original sources:** [Hugging Face model card and files](https://huggingface.co/inclusionAI/Ling-3.3-flash), [commit history](https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main). **Published:** Repository created December 24, 2026, with release-day documentation updates on December 25; treated as a catch-up, not a first launch in this window. **Source type:** Vendor model card and public weight repository. **Cross-check:** Files and card come from the same project; performance was not independently replicated. **Confidence:** Weights and license inspectable; performance and production value unverified. **Trend:** Open-weight multimodal models heating up.\n\n## Watch next\n\n- Compare HappyShrimp 2.0 with other tools on edit success, rights workflows and cost per usable finished clip.\n- Test Ling-3.3-flash context, throughput, quality and full deployment costs on target hardware.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

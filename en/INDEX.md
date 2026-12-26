@@ -6,6 +6,7 @@
 
 ### December
 
+- [2026-12-26 AI Daily Brief (one current development; one catch-up)](daily/2026-12/2026-12-26.md) · [HTML](daily/2026-12/2026-12-26.html) · [中文](../daily/2026-12/2026-12-26.md)
 - [2026-12-25 AI Daily Brief (one major release; one research catch-up)](daily/2026-12/2026-12-25.md) · [HTML](daily/2026-12/2026-12-25.html) · [中文](../daily/2026-12/2026-12-25.md)
 - [2026-12-24 AI Daily Brief (no major in-window update; four catch-ups)](daily/2026-12/2026-12-24.md) · [HTML](daily/2026-12/2026-12-24.html) · [中文](../daily/2026-12/2026-12-24.md)
 - [2026-12-23 AI Daily Brief (eight developments; one catch-up)](daily/2026-12/2026-12-23.md) · [HTML](daily/2026-12/2026-12-23.html) · [中文](../daily/2026-12/2026-12-23.md)
