@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>Source-verified global AI industry briefings for product decisions and editorial planning<br>with investment monitoring and technical context as additional lenses</p>
 <p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
-<p><a href="en/daily/2026-12/2026-12-26.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W51.md">Read W51</a> · <a href="en/INDEX.md">Browse the archive</a></p>
+<p><a href="en/daily/2026-12/2026-12-27.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W51.md">Read W51</a> · <a href="en/INDEX.md">Browse the archive</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 ## Current key trends
 
-**Latest edition:** [December 26](en/daily/2026-12/2026-12-26.md) covers HappyShrimp 2.0 music editing and the Ling-3.3-flash open-weight model catch-up. Access, quality and cost need hands-on tests.
+**Latest edition:** [December 27](en/daily/2026-12/2026-12-27.md) finds no major in-window update and catches up on Tencent Hy4.1 flash open weights. Performance and task economics require independent testing.
 
 1. **Policy boundaries now affect model supply chains, not only app access.** The [US Federal Register's DeepSeek order](en/daily/2026-10/2026-10-21.md) applies to federal civilian procurement and IT systems, including specified third-party implementations; it is not a universal US private-use ban. Check the July signature and October publication timeline.
 2. **Model competition is shifting from announcements to cost per completed task.** [GPT-6.1 Terra](en/daily/2026-10/2026-10-27.md) adds a lower-priced visual/computer-use option, but its strong benchmark figures are vendor-reported. [MiniMax M3.1 Flash weights](en/daily/2026-10/2026-10-24.md) are downloadable under a community license requiring attribution and authorization above $20 million annual revenue. Compare licenses, hardware, quality, retries, and end-to-end cost.
@@ -48,6 +48,7 @@ flowchart LR
 
 ## Historical content
 
+- [2026-12-27 AI Daily Brief (no major update; one model catch-up)](en/daily/2026-12/2026-12-27.md) · [中文](daily/2026-12/2026-12-27.md)
 - [2026-12-26 AI Daily Brief (music API; open-weight model catch-up)](en/daily/2026-12/2026-12-26.md) · [中文](daily/2026-12/2026-12-26.md)
 - [2026-12-25 AI Daily Brief (sound generation; Lean research catch-up)](en/daily/2026-12/2026-12-25.md) · [中文](daily/2026-12/2026-12-25.md)
 - [2026-12-24 AI Daily Brief (no major in-window update; four catch-ups)](en/daily/2026-12/2026-12-24.md) · [中文](daily/2026-12/2026-12-24.md)
