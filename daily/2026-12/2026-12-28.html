@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2026-12-28</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2026-12-28.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2026-12/2026-12-28.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2026-12-28\n\n[中文（当前）](2026-12-28.md) · [English](../../en/daily/2026-12/2026-12-28.md)\n\n- **采集截止：** 2026-12-28 10:30（北京时间）；与[昨日](2026-12-27.md)去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md) · [W52 周报](../../weekly/2026-W52.md)。\n- **本期 2 条高信号动态。** 周末发布较少，不以旧闻凑足通常条数。仅标日期的公告无法确定精确的窗口时刻。\n\n## 今日关键结论\n\n1. **HBM4E 进入量产声明阶段，交付仍需分层核验。** SK hynix 宣布开始 8 层 32GB HBM4E 量产；客户认证、扩产及最终 AI 加速卡交付不是同一里程碑。\n2. **美国先进芯片出口法案的政治表态出现反转。** AP 与 Axios 报道总统表示不签署但让法案推进；截至采集时未直接核得官方最终法律文本，不能把报道写成已经生效的新规则。\n\n```mermaid\nflowchart LR\n  A[\"厂商交付声明与媒体报道\"] --> B[\"官方文本、客户和供应验证\"]\n  B --> C[\"算力供应与政策判断\"]\n```\n\n## 当期动态\n\n### 1. SK hynix 宣布 HBM4E 开始量产\n\n- **发生了什么｜公司公告：** SK hynix 12 月 27 日称已完成 HBM4E 开发并开始 8 层 32GB 产品量产；公司声称单引脚速率超过 16Gbps、能效比上一代 HBM4 提高逾 20%。公司同时说将按未来客户需求扩大产量，量产启动不代表所有客户认证及大规模出货完成。\n- **为什么重要｜投资观察、产品决策：** 高带宽内存是 AI 加速器供给链一环。需跟踪客户认证、良率、实际出货、整机供给与成本；厂商性能数据不等于独立系统测试。\n- **原始信源：** [SK hynix 英文公告](https://news.skhynix.com/en/mass-production-hbm4e/)、[中文公告](https://news.skhynix.com/cn/mass-production-hbm4e/)。**发布时间：** 2026-12-27（仅标日）。**信源类型：** 公司公告。**交叉验证：** 两版为同一公司公告，未见独立客户确认。**可信度：** 量产声明高；性能、良率和交付规模待验证。**趋势：** AI 算力供应链持续升温。\n\n### 2. 媒体报道美国芯片出口法案签署立场变化\n\n- **发生了什么｜媒体报道，法律状态待官方核验：** AP 和 Axios 12 月 27 日报道，美国总统表示不会签署《2026 年出口管制现代化法案》，但会让法案继续推进。报道提到法案拟收紧先进芯片出口许可与相关云服务规则。总统表态、国会程序、正式法律文本和生效日期须分开；本期未从可访问的一手官方页面核实最终法定状态。\n- **为什么重要｜产品决策、投资观察：** 对模型训练算力和跨境部署有潜在影响，但不能依据媒体转述立即更改合规结论或推算全部市场需求。应等待正式文本、执行细则及适用范围。\n- **信源：** [AP 报道](https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d)、[Axios 报道](https://www.axios.com/2026/12/27/trump-chip-exports-china-bill)。**发布时间：** 2026-12-27（报道；具体时刻依页面）。**信源类型：** 独立主流媒体；原始官方文本待核。**交叉验证：** 两家媒体分别报道相同表态，非正式法条验证。**可信度：** 表态报道中高；法律最终状态待验证。**趋势：** 芯片出口政策出现反转信号，尚未落地。\n\n## 后续观察\n\n- 追踪 HBM4E 客户认证和实际出货，与加速器交付区分。\n- 核对美国法案的官方文本、签署或不签署程序、最终生效日期及具体芯片/云服务范围。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
