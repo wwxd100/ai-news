@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Brief · 2026-12-29</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2026-12/2026-12-29.html" lang="zh-CN">中文</a><a href="2026-12-29.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Daily Brief · 2026-12-29\n\n[English (current)](2026-12-29.md) · [中文](../../../daily/2026-12/2026-12-29.md)\n\n- **Collection cutoff:** December 29, 2026, 10:30 Beijing time; deduplicated against [yesterday](2026-12-28.md). [Index](../../INDEX.md) · [trend tracker](../../../TRACKERS.md).\n- **One current weight delivery and one December 27 security-announcement catch-up.** The earlier model announcement and this weight release are not counted as two new models.\n\n## Key conclusions\n\n1. **MAGI-2 moved from an online model to downloadable weights and inference code.** Sand.ai published artifacts for joint audio-video generation. The model card calls for about eight GPUs with 240GB memory each, making this a research or large-infrastructure option rather than a low-barrier creator tool today.\n2. **Google added cryptanalysis misuse restrictions to Gemini Carbon and Neon.** The company says the limits target attacks on widely used cryptography while allowing defensive migration work. False positives and blocking effectiveness have no independent evaluation in this edition.\n\n```mermaid\nflowchart LR\n  A[\"Weight delivery or safeguard notice\"] --> B[\"Access and independent tests\"]\n  B --> C[\"Production choice and safety boundaries\"]\n```\n\n## In-window development\n\n### 1. Sand.ai releases MAGI-2 weights and inference code\n\n- **What happened | Weight delivery, not the model's first appearance:** Sand.ai's Hugging Face repository records a MAGI-2 weight commit on December 28 and links inference code. The card describes 482B total parameters, about 27B active per token, with text, first-frame or multimodal-reference input for video and sound generation. It directly outputs 540p or 720p stereo video. The weights carry the MAGI Model Community License; downloadable weights alone do not establish open-source status. The original product description predates this delivery.\n- **Why it matters | Product decisions, editorial planning, investment monitoring:** Joint audio-video output may reduce post-production alignment work, but the card specifies eight GPUs with about 240GB memory each. Test actual generation time, consistency, edit rework, licensing and total cost. Audio-video generation is not an interactive game world model.\n- **Original sources:** [Hugging Face weights and model card](https://huggingface.co/sand-ai/MAGI-2), [commit history](https://huggingface.co/sand-ai/MAGI-2/commits/main), [earlier Sand.ai product post](https://sand.ai/blog/magi-2). **Published:** Weight commit December 28, 2026, 15:57 (page timezone not stated); earlier product post predates it. **Source type:** Vendor weight repository, inference-code entry and company post. **Cross-check:** Weights and card come from the same team; quality and costs were not independently replicated. **Confidence:** High that artifacts exist; production value unverified. **Trend:** Joint audio-video generation heating up; weight delivery landed.\n\n## Catch-up development\n\n### 2. Google DeepMind announces Gemini cryptanalysis safeguards\n\n- **What happened | Safety-policy and mechanism announcement:** On December 27 Google DeepMind said it had begun rolling out restrictions on Gemini Carbon and Neon intended to prevent attacks on widely used cryptographic schemes, and would clarify its generative AI prohibited-use policy. The company says defensive security and migration to post-quantum cryptography should remain available. It did not provide a full independent test establishing false-positive or bypass rates.\n- **Why it matters | Product decisions, investment monitoring, technical context:** Model capability and permitted use are changing together. Security teams should verify availability for real migration, audit and authorized research tasks, rather than treating policy text as proven protection.\n- **Original source:** [Google DeepMind notice](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/). **Published:** December 27, 2026 (catch-up; day only). **Source type:** Company safety notice. **Cross-check:** Single company source; no independent red-team result reviewed here. **Confidence:** High for the notice and named models; effectiveness unverified. **Trend:** Frontier-model capability restrictions heating up.\n\n## Watch next\n\n- Test MAGI-2 audio-video synchronization, rework, speed and full hardware costs on matched material.\n- Track independent Gemini safeguard tests, false positives and completion of legitimate defensive tasks.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>
