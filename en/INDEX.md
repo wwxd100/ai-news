@@ -6,6 +6,7 @@
 
 ### December
 
+- [2026-12-30 AI Daily Brief (Claude Desktop test reversal)](daily/2026-12/2026-12-30.md) · [HTML](daily/2026-12/2026-12-30.html) · [中文](../daily/2026-12/2026-12-30.md)
 - [2026-12-29 AI Daily Brief (weights and safeguard catch-up)](daily/2026-12/2026-12-29.md) · [HTML](daily/2026-12/2026-12-29.html) · [中文](../daily/2026-12/2026-12-29.md)
 - [2026-12-28 AI Daily Brief (two high-signal developments)](daily/2026-12/2026-12-28.md) · [HTML](daily/2026-12/2026-12-28.html) · [中文](../daily/2026-12/2026-12-28.md)
 - [2026-W52 Weekly Brief](weekly/2026-W52.md) · [HTML](weekly/2026-W52.html) · [中文](../weekly/2026-W52.md)
