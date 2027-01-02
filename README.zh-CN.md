@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>面向产品决策与内容选题的全球 AI 行业资讯与研究简报<br>兼顾投资观察与技术背景梳理</p>
 <p><a href="README.md">English</a> · <strong>中文</strong></p>
-<p><a href="daily/2027-01/2027-01-01.md">阅读最新日报</a> · <a href="monthly/2026-12.md">十二月月报</a> · <a href="quarterly/2026-Q4.md">Q4 季报</a> · <a href="yearly/2026.md">2026 年报</a> · <a href="INDEX.md">浏览完整索引</a></p>
+<p><a href="daily/2027-01/2027-01-02.md">阅读最新日报</a> · <a href="monthly/2026-12.md">十二月月报</a> · <a href="quarterly/2026-Q4.md">Q4 季报</a> · <a href="yearly/2026.md">2026 年报</a> · <a href="INDEX.md">浏览完整索引</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@
 
 ## 当前关键趋势
 
-**最新一期：** [1 月 1 日日报](daily/2027-01/2027-01-01.md)追踪 Grok 5 Beta 与 River-1-Base。[12 月](monthly/2026-12.md)、[Q4](quarterly/2026-Q4.md)及[资料受限的 2026 年](yearly/2026.md)汇总已发布。
+**最新一期：** [1 月 2 日日报](daily/2027-01/2027-01-02.md)追踪 Arcee Neo 权重与 TRELLIS.3 研究补录。[12 月](monthly/2026-12.md)、[Q4](quarterly/2026-Q4.md)及[资料受限的 2026 年](yearly/2026.md)汇总已发布。
 
 1. **政策边界开始影响模型供应链，而非仅是 App 访问。** [美国《联邦公报》的 DeepSeek 令](daily/2026-10/2026-10-21.md)针对联邦民事机构采购与 IT 系统，也包含特定第三方实现；不是美国私人使用全面禁令。7 月签署与 10 月刊登应分清。
 2. **模型竞争从发布转向单位任务成本。** [GPT-6.1 Terra](daily/2026-10/2026-10-27.md)新增较低价视觉/计算机操作选项，但亮眼榜分来自厂商自报。[MiniMax M3.1 Flash 权重](daily/2026-10/2026-10-24.md)已可下载，采用需署名且年收入超过 2000 万美元需授权的社区许可。按许可、硬件、质量、重试和完整任务成本比较。
@@ -43,6 +43,8 @@
 
 27. **受限 beta 与大型基础模型权重是不同的产品输入。** [Grok 5 Beta 和 River-1-Base](daily/2027-01/2027-01-01.md)分别提供选择性前沿模型测试和可检查预训练权重；选型前需核访问、许可、后训练及完整任务成本。
 
+28. **权重交付与研究代码须分开验收。** [Arcee Neo 和 TRELLIS.3](daily/2027-01/2027-01-02.md)分别提供可检查的基础模型权重与部分 3D 推理代码；后训练、第三方许可和缺失的 3D 权重仍决定实际部署。
+
 ```mermaid
 flowchart LR
   A["模型、工具与政策增量"] --> B["任务质量和适用边界"]
@@ -51,6 +53,8 @@ flowchart LR
 ```
 
 ## 历史内容
+
+- [2027-01-02 AI 日报（Arcee Neo；TRELLIS.3）](daily/2027-01/2027-01-02.md) · [English](en/daily/2027-01/2027-01-02.md)
 
 - [2027-01-01 AI 日报（Grok 5 Beta；River-1-Base）](daily/2027-01/2027-01-01.md) · [English](en/daily/2027-01/2027-01-01.md)
 - [2026-12 月报](monthly/2026-12.md) · [English](en/monthly/2026-12.md)

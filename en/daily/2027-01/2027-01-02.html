@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily Brief · 2027-01-02</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../../daily/2027-01/2027-01-02.html" lang="zh-CN">中文</a><a href="2027-01-02.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Daily Brief · 2027-01-02\n\n[English (current)](2027-01-02.md) · [中文](../../../daily/2027-01/2027-01-02.md)\n\n- **Collection cutoff:** January 2, 2027, 10:55 Beijing time; deduplicated against the [previous edition](2027-01-01.md). [Index](../../INDEX.md) · [trend tracker](../../../TRACKERS.md).\n- **One current model delivery and one research catch-up.** Few high-confidence releases appeared during the New Year holiday; forecasts and reposts are not used to fill a 20-item quota. The TRELLIS.3 paper was originally submitted December 30, 2026 and is marked as a catch-up.\n\n## Key conclusions\n\n1. **Weights for Arcee Neo's two pretrained base models are public.** Neo-Flash-Base uses layer looping in a sparse MoE. Its 7.04B activations in one pass and 13.19B weight activations after counting the loops are different measures. Post-trained versions remain planned.\n2. **TRELLIS.3 describes a unified route to 3D geometry generation and local editing, but the full system cannot yet be reproduced.** Microsoft has published shape-generation inference code and a paper. Pretrained weights await approval; the paper's multi-turn local-editing examples are not yet a public runnable feature.\n\n```mermaid\nflowchart LR\n  A[\"Model and research release\"] --> B[\"Check weights, code and license\"]\n  B --> C[\"Independent task tests\"]\n  C --> D[\"Product availability judgment\"]\n```\n\n## Current development\n\n### 1. Arcee AI releases Neo-Flash-Base and Neo-Lite-Base weights\n\n- **What happened | Delivered artifacts; performance is a vendor claim:** Arcee released two open-weight pretrained base models on January 1. Neo-Flash-Base has 426B total parameters and 7.04B active in one pass, or about 13.19B weight activations when repeated middle layers are counted. Neo-Lite-Base has 206B total parameters and 4.07B active per token. Both model cards list the OpenMDW-1.1 license and 512K context; Flash lists about 852GB of BF16 weights or about 340GB prepacked. The company's training-efficiency and coding-evaluation results lack independent replication.\n- **Why it matters | Product decisions, investment monitoring, technical context:** Layer looping changes what an active-parameter count means, so a single number cannot establish latency or memory demand. Neither checkpoint is instruction post-trained. Model selection needs license, hardware, post-training, latency and cost-per-completed-task checks; available weights do not make a ready-to-use agent.\n- **Original sources:** [Arcee announcement](https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base), [Neo-Flash-Base model card](https://huggingface.co/arcee-ai/Neo-Flash-Base), [Neo-Lite-Base model card](https://huggingface.co/arcee-ai/Neo-Lite-Base). **Published:** January 1, 2027 (announcement date; no exact time listed). **Source type:** Company technical post and Hugging Face weight artifacts. **Cross-check:** The same team's post and repositories confirm delivery; no independent quality or cost replication reviewed. **Confidence:** High for weights, license, model type and card-listed architecture; performance gains unverified. **Trend:** Large open-weight base models heating up; weight delivery landed.\n\n## Research catch-up\n\n### 2. Microsoft TRELLIS.3 paper and shape-generation inference code are public\n\n- **What happened | Paper results and partial code:** The TRELLIS.3 paper, submitted December 30, proposes composing whole-shape generation, surface refinement and local changes with one 3D generative model. Microsoft's GitHub repository now has shape-generation inference code and accepts up to eight reference images of the same object. It says pretrained-weight release is subject to approval and training code has not been released. Local editing and scene extension shown in the paper are author demonstrations; the current repository does not enable direct reproduction of the complete system.\n- **Why it matters | Product decisions, editorial planning, technical context:** Reliable local geometry editing could reduce full asset remakes in game and interactive-content production. For now, the paper and code structure can be assessed, but this is not a deployable generation model. A 3D asset workflow is also distinct from a game world model that runs and updates state continuously.\n- **Original sources:** [arXiv paper](https://arxiv.org/abs/2612.49085), [Microsoft GitHub repository](https://github.com/microsoft/TRELLIS.3). **Published:** Paper on December 30, 2026, 18:43 UTC; repository checked January 2, 2027, with its initial release time unverified. **Source type:** Paper and official code repository. **Cross-check:** Paper and code confirm the research and partial inference code; weights, full editing workflow and results lack external replication. **Confidence:** High for paper date, code and missing weights; quality and production utility unverified. **Trend:** Editable 3D artifacts heating up; full delivery pending verification.\n\n## Watch next\n\n- Arcee post-trained versions' actual release date, independent coding-task outcomes and full inference cost at matched budgets.\n- TRELLIS.3 weights and training code, reproducible local editing and commercial licensing of third-party dependencies.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

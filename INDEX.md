@@ -60,6 +60,8 @@
 
 ## 2027-01
 
+- [2027-01-02 AI 日报（Arcee Neo；TRELLIS.3 补录）](daily/2027-01/2027-01-02.md) · [English](en/daily/2027-01/2027-01-02.md) · [HTML](daily/2027-01/2027-01-02.html)
+
 - [2027-01-01 AI 日报（Grok 5 Beta、River-1-Base）](daily/2027-01/2027-01-01.md) · [English](en/daily/2027-01/2027-01-01.md) · [HTML](daily/2027-01/2027-01-01.html)
 
 ## 2026-12

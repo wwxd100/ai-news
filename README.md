@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>Source-verified global AI industry briefings for product decisions and editorial planning<br>with investment monitoring and technical context as additional lenses</p>
 <p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
-<p><a href="en/daily/2027-01/2027-01-01.md">Read the latest brief</a> · <a href="en/monthly/2026-12.md">December review</a> · <a href="en/quarterly/2026-Q4.md">Q4 review</a> · <a href="en/yearly/2026.md">2026 review</a> · <a href="en/INDEX.md">Browse the archive</a></p>
+<p><a href="en/daily/2027-01/2027-01-02.md">Read the latest brief</a> · <a href="en/monthly/2026-12.md">December review</a> · <a href="en/quarterly/2026-Q4.md">Q4 review</a> · <a href="en/yearly/2026.md">2026 review</a> · <a href="en/INDEX.md">Browse the archive</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 ## Current key trends
 
-**Latest edition:** [January 1](en/daily/2027-01/2027-01-01.md) covers Grok 5 Beta and River-1-Base. The [December](en/monthly/2026-12.md), [Q4](en/quarterly/2026-Q4.md) and [limited-archive 2026](en/yearly/2026.md) reviews are now available.
+**Latest edition:** [January 2](en/daily/2027-01/2027-01-02.md) covers Arcee Neo weights and the TRELLIS.3 research catch-up. The [December](en/monthly/2026-12.md), [Q4](en/quarterly/2026-Q4.md) and [limited-archive 2026](en/yearly/2026.md) reviews are now available.
 
 1. **Policy boundaries now affect model supply chains, not only app access.** The [US Federal Register's DeepSeek order](en/daily/2026-10/2026-10-21.md) applies to federal civilian procurement and IT systems, including specified third-party implementations; it is not a universal US private-use ban. Check the July signature and October publication timeline.
 2. **Model competition is shifting from announcements to cost per completed task.** [GPT-6.1 Terra](en/daily/2026-10/2026-10-27.md) adds a lower-priced visual/computer-use option, but its strong benchmark figures are vendor-reported. [MiniMax M3.1 Flash weights](en/daily/2026-10/2026-10-24.md) are downloadable under a community license requiring attribution and authorization above $20 million annual revenue. Compare licenses, hardware, quality, retries, and end-to-end cost.
@@ -43,6 +43,8 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 27. **Restricted beta and large base-model weights are different product inputs.** [Grok 5 Beta and River-1-Base](en/daily/2027-01/2027-01-01.md) add a selective frontier-model test and an inspectable pretrained checkpoint. Compare access, license, post-training needs and complete-task cost before selection.
 
+28. **Weight delivery and research code need distinct product gates.** [Arcee Neo and TRELLIS.3](en/daily/2027-01/2027-01-02.md) bring inspectable base-model weights and partial 3D inference code, respectively. Post-training, licensed dependencies and missing 3D weights still govern deployment.
+
 ```mermaid
 flowchart LR
   A["Model, tool and policy changes"] --> B["Task quality and scope"]
@@ -51,6 +53,8 @@ flowchart LR
 ```
 
 ## Historical content
+
+- [2027-01-02 AI Daily Brief (Arcee Neo; TRELLIS.3)](en/daily/2027-01/2027-01-02.md) · [中文](daily/2027-01/2027-01-02.md)
 
 - [2027-01-01 AI Daily Brief (Grok 5 Beta; River-1-Base)](en/daily/2027-01/2027-01-01.md) · [中文](daily/2027-01/2027-01-01.md)
 - [2026-12 Monthly Review](en/monthly/2026-12.md) · [中文](monthly/2026-12.md)

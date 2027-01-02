@@ -6,6 +6,8 @@
 
 ### January
 
+- [2027-01-02 AI Daily Brief (Arcee Neo; TRELLIS.3 catch-up)](daily/2027-01/2027-01-02.md) · [HTML](daily/2027-01/2027-01-02.html) · [中文](../daily/2027-01/2027-01-02.md)
+
 - [2027-01-01 AI Daily Brief (Grok 5 Beta; River-1-Base)](daily/2027-01/2027-01-01.md) · [HTML](daily/2027-01/2027-01-01.html) · [中文](../daily/2027-01/2027-01-01.md)
 
 ## 2026
