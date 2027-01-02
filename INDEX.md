@@ -58,8 +58,15 @@
 - [2026-09-10 AI 日报](daily/2026-09/2026-09-10.md)
 - [2026-09-08 AI 日报](daily/2026-09/2026-09-08.md)
 
+## 2027-01
+
+- [2027-01-01 AI 日报（Grok 5 Beta、River-1-Base）](daily/2027-01/2027-01-01.md) · [English](en/daily/2027-01/2027-01-01.md) · [HTML](daily/2027-01/2027-01-01.html)
+
 ## 2026-12
 
+- [2026-12 AI 月报](monthly/2026-12.md) · [English](en/monthly/2026-12.md) · [HTML](monthly/2026-12.html)
+- [2026-Q4 AI 季报](quarterly/2026-Q4.md) · [English](en/quarterly/2026-Q4.md) · [HTML](quarterly/2026-Q4.html)
+- [2026 年度档案复盘（资料受限）](yearly/2026.md) · [English](en/yearly/2026.md) · [HTML](yearly/2026.html)
 - [2026-12-31 AI 日报（2 条更新、2 条补录）](daily/2026-12/2026-12-31.md) · [English](en/daily/2026-12/2026-12-31.md) · [HTML](daily/2026-12/2026-12-31.html)
 - [2026-12-30 AI 日报（Claude Desktop 测试撤回）](daily/2026-12/2026-12-30.md) · [English](en/daily/2026-12/2026-12-30.md) · [HTML](daily/2026-12/2026-12-30.html)
 - [2026-12-29 AI 日报（1 条权重交付、1 条补录）](daily/2026-12/2026-12-29.md) · [English](en/daily/2026-12/2026-12-29.md) · [HTML](daily/2026-12/2026-12-29.html)

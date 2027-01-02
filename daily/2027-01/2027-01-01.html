@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 行业资讯日报 · 2027-01-01</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="2027-01-01.html" lang="zh-CN" aria-current="page">中文</a><a href="../../en/daily/2027-01/2027-01-01.html" lang="en">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI 行业资讯日报 · 2027-01-01\n\n[中文（当前）](2027-01-01.md) · [English](../../en/daily/2027-01/2027-01-01.md)\n\n- **采集截止：** 2027-01-01 10:30（北京时间）；与[上期](../2026-12/2026-12-31.md)去重。[索引](../../INDEX.md) · [趋势追踪](../../TRACKERS.md)。\n- **本期 2 条 2026 年 12 月 31 日发布、在本次采集窗口确认的动态。** 新年假期不以未经核实的传闻凑数；两条均按原始发布日纳入[2026-12 月报](../../monthly/2026-12.md)。\n\n## 今日关键结论\n\n1. **Grok 5 已进入申请制测试，而非全面可用。** SpaceX Super Intelligence 发布面向编程、工程和知识工作的 beta；游戏和 3D 演示是开发工件，不是模型自身在实时模拟世界。\n2. **River-1-Base 公开权重，但它是预训练基础模型。** 官方模型卡列出 2.66T 总参数、52.8B 每 token 激活参数和约 5.32TB 权重；部署、后训练、许可和成本门槛与即用型聊天模型不同。\n\n```mermaid\nflowchart LR\n  A[\"受限模型测试或开放权重\"] --> B[\"访问与许可核对\"]\n  B --> C[\"同任务质量及完整成本\"]\n```\n\n## 当期动态\n\n### 1. SpaceX Super Intelligence 发布 Grok 5 Beta\n\n- **发生了什么｜受限交付及厂商评测：** 12 月 31 日官方发布 Grok 5 Beta，供申请测试，定位编程、工程和知识工作。发布页展示游戏、3D 工程演示及多项基准；厂商称某些 SpaceX/Tesla 工程任务领先，其图表也显示不同基准有不同领先模型。API beta 有折扣，普遍可用时间未公布。\n- **为什么重要｜产品决策、内容选题、投资观察：** 前沿模型的能力比较需拆成可用资格、实际任务完成率、工具调用、耗时和费用。官网展示的可玩场景由模型编写代码形成，不能直接认定 Grok 5 是持续生成的世界模型；需独立重跑制作过程与成品玩法。\n- **原始信源：** [Grok 5 官方发布](https://spacexsi.com/news/grok-5)。**发布时间：** 2026-12-31（公告标日，未见精确时刻）。**信源类型：** 公司模型公告与演示。**交叉验证：** 本期未取得独立基准或开放访问复测。**可信度：** beta 公告与申请入口高；性能、演示归因与广泛可用性待验证。**趋势：** 前沿模型分层准入持续升温；受限 beta 已落地。\n\n### 2. River AI 公开 River-1-Base 权重与模型卡\n\n- **发生了什么｜可检查工件、性能为厂商主张：** River AI 12 月 31 日发布 River-1-Base 预训练基础模型，称其为 2.66T 总参数、52.8B 每 token 激活参数、原生约 100 万 token 上下文的 MoE。Hugging Face 仓库列出 254 个权重分片、总量约 5.32TB，并标明自定义 River Open Model License。它尚非指令微调或聊天模型。公司关于训练效率与效果的对比是自测。\n- **为什么重要｜产品决策、投资观察、知识扫盲：** 开放权重增加研究与后训练选项，但总权重、服务硬件、许可证和后训练成本决定能否成为可用产品。不能把预训练基础模型的损失或厂商比较写成现成 Agent 的任务完成率。\n- **原始信源：** [River AI 发布](https://river.ai/river-1-base)、[Hugging Face 模型卡与权重](https://huggingface.co/riverai-org/River-1-Base)。**发布时间：** 2026-12-31（发布页标日；精确时刻未列）。**信源类型：** 公司技术发布与模型仓库。**交叉验证：** 同一团队的文章和工件确认权重存在；性能、训练成本与长上下文效果未获独立复测。**可信度：** 模型工件、规模和基础模型定位高；比较收益待验证。**趋势：** 大规模开放权重持续升温；权重交付已落地。\n\n## 后续观察\n\n- 对 Grok 5 测试资格、API 实际价格和同任务游戏开发完成率做独立核验。\n- 对 River-1-Base 核许可证、可复现加载、后训练收益和单位任务推理成本。\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid \u8bed\u6cd5\u9519\u8bef\uff1a" + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

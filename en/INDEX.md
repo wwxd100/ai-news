@@ -2,10 +2,19 @@
 
 [English (current)](INDEX.md) · [中文](../INDEX.md)
 
+## 2027
+
+### January
+
+- [2027-01-01 AI Daily Brief (Grok 5 Beta; River-1-Base)](daily/2027-01/2027-01-01.md) · [HTML](daily/2027-01/2027-01-01.html) · [中文](../daily/2027-01/2027-01-01.md)
+
 ## 2026
 
 ### December
 
+- [2026-12 Monthly Brief](monthly/2026-12.md) · [HTML](monthly/2026-12.html) · [中文](../monthly/2026-12.md)
+- [2026-Q4 Quarterly Brief](quarterly/2026-Q4.md) · [HTML](quarterly/2026-Q4.html) · [中文](../quarterly/2026-Q4.md)
+- [2026 Annual Archive Review (limited evidence)](yearly/2026.md) · [HTML](yearly/2026.html) · [中文](../yearly/2026.md)
 - [2026-12-31 AI Daily Brief (two updates; two catch-ups)](daily/2026-12/2026-12-31.md) · [HTML](daily/2026-12/2026-12-31.html) · [中文](../daily/2026-12/2026-12-31.md)
 - [2026-12-30 AI Daily Brief (Claude Desktop test reversal)](daily/2026-12/2026-12-30.md) · [HTML](daily/2026-12/2026-12-30.html) · [中文](../daily/2026-12/2026-12-30.md)
 - [2026-12-29 AI Daily Brief (weights and safeguard catch-up)](daily/2026-12/2026-12-29.md) · [HTML](daily/2026-12/2026-12-29.html) · [中文](../daily/2026-12/2026-12-29.md)

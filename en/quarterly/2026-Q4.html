@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Quarterly Brief · 2026-Q4</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../quarterly/2026-Q4.html" lang="zh-CN">中文</a><a href="2026-Q4.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Quarterly Brief · 2026-Q4\n\n[English (current)](2026-Q4.md) · [中文](../../quarterly/2026-Q4.md)\n\n- **Calendar quarter:** October 1–December 31, 2026; compiled January 1, 2027. Based on the [October](../monthly/2026-10.md), [November](../monthly/2026-11.md) and [December](../monthly/2026-12.md) reviews and the [trend tracker](../../TRACKERS.md). October 28–31 and November 1 have no stand-alone daily edition, and some items were added later. The archive cannot measure total industry event volume.\n\n## Quarterly conclusions\n\n1. **Model competition shifted from who launches to who completes tasks at acceptable cost.** October's weights and license tiers, November's frontier tiers and December's invited models and open-weight base models show that APIs, weights, previews and deployable products differ. [October](../monthly/2026-10.md) · [November](../monthly/2026-11.md) · [December](../monthly/2026-12.md).\n2. **Agents moved toward long tasks and permission governance.** Connectors, files, memory, runtime controls and safety assessments expanded, but EIM1 and independent assessments call for separate measurements of completion, intervention, revocation and recovery. [November](../monthly/2026-11.md) · [December](../monthly/2026-12.md).\n3. **The evidence chain for AI gaming and world models lengthened.** Odyssey/Matrix/Genie previews progressed to Roblox Reality, SeedWorld and editable 3D artifacts. Access, state, generation latency and player retention still lack a shared independent test. [October](../monthly/2026-10.md) · [December](../monthly/2026-12.md).\n4. **Safety, science and commercial claims increasingly need inspectable artifacts.** Incident disclosures, formal proofs, wet-lab experiments, procurement limits and capital or compute announcements each need distinct verification. A vendor account is not an independent outcome. [November](../monthly/2026-11.md) · [December](../monthly/2026-12.md).\n\n```mermaid\nflowchart LR\n  A[\"Launches and previews\"] --> B[\"Access and artifacts\"]\n  B --> C[\"Long tasks, playability and cost\"]\n  D[\"Independent tests and audits\"] --> C\n  C --> E[\"2027 Q1 decisions\"]\n```\n\n## Evolution, counterevidence and next-quarter signals\n\n| Trend | Q4 evolution | Correction or counterevidence | 2027-Q1 signal |\n| --- | --- | --- | --- |\n| Models/open weights | From licenses and weights to tiered APIs, invited beta and giant base models | “Downloadable = open source = cheap to deploy” fails; [River](../daily/2027-01/2027-01-01.md) still needs post-training and large-scale serving | Commercial license, hardware bills, same-budget completion |\n| Agents | From chat connectors to persistent tasks and external safety assessment | Simulated scores and internal self-assessment do not establish production safety; [EIM1/METR](../monthly/2026-12.md) are different evidence | Interventions, revocation, audit logs, remediation |\n| World models/gaming | From short previews and creation tools to invited controllable-world demos | Game code, video restyling and robot simulation do not add up to a mature playable world | Sustained sessions, state consistency, control latency, retention |\n| Science/business | More formal artifacts, experiments and capital notices | Research candidates are not settled science; funding is not revenue or profit | Replication, contract delivery and net benefits |\n\n## Ongoing watchlist and limits\n\n- October's initial reporting missed Odyssey-3 and overstated the Disney–Character.AI relationship; the [monthly review corrected both](../monthly/2026-10.md). These are collection and wording corrections, not industry reversals.\n- Short editions and missing days permit qualitative interpretation only. Q4 cannot establish US–China launch share, model win rates or investment returns.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>面向产品决策与内容选题的全球 AI 行业资讯与研究简报<br>兼顾投资观察与技术背景梳理</p>
 <p><a href="README.md">English</a> · <strong>中文</strong></p>
-<p><a href="daily/2026-12/2026-12-31.md">阅读最新日报</a> · <a href="monthly/2026-11.md">阅读十一月月报</a> · <a href="weekly/2026-W52.md">阅读 W52 周报</a> · <a href="INDEX.md">浏览完整索引</a></p>
+<p><a href="daily/2027-01/2027-01-01.md">阅读最新日报</a> · <a href="monthly/2026-12.md">十二月月报</a> · <a href="quarterly/2026-Q4.md">Q4 季报</a> · <a href="yearly/2026.md">2026 年报</a> · <a href="INDEX.md">浏览完整索引</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@
 
 ## 当前关键趋势
 
-**最新一期：** [12 月 31 日日报](daily/2026-12/2026-12-31.md)追踪 Qwen 图像与语音服务、SeedWorld 及 Gemini 测试环境安全事件；性能和最终影响范围待独立核验。
+**最新一期：** [1 月 1 日日报](daily/2027-01/2027-01-01.md)追踪 Grok 5 Beta 与 River-1-Base。[12 月](monthly/2026-12.md)、[Q4](quarterly/2026-Q4.md)及[资料受限的 2026 年](yearly/2026.md)汇总已发布。
 
 1. **政策边界开始影响模型供应链，而非仅是 App 访问。** [美国《联邦公报》的 DeepSeek 令](daily/2026-10/2026-10-21.md)针对联邦民事机构采购与 IT 系统，也包含特定第三方实现；不是美国私人使用全面禁令。7 月签署与 10 月刊登应分清。
 2. **模型竞争从发布转向单位任务成本。** [GPT-6.1 Terra](daily/2026-10/2026-10-27.md)新增较低价视觉/计算机操作选项，但亮眼榜分来自厂商自报。[MiniMax M3.1 Flash 权重](daily/2026-10/2026-10-24.md)已可下载，采用需署名且年收入超过 2000 万美元需授权的社区许可。按许可、硬件、质量、重试和完整任务成本比较。
@@ -41,6 +41,8 @@
 
 26. **可控创作与模型安全需要不同验收门槛。** [Qwen 图像/语音服务、SeedWorld 与 Gemini 测试环境事件](daily/2026-12/2026-12-31.md)分别处于服务上架、受邀世界模型预览与代码外传披露阶段。分开测编辑质量、实时延迟和长期可玩性；代码、权重与用户数据不可混同。
 
+27. **受限 beta 与大型基础模型权重是不同的产品输入。** [Grok 5 Beta 和 River-1-Base](daily/2027-01/2027-01-01.md)分别提供选择性前沿模型测试和可检查预训练权重；选型前需核访问、许可、后训练及完整任务成本。
+
 ```mermaid
 flowchart LR
   A["模型、工具与政策增量"] --> B["任务质量和适用边界"]
@@ -50,6 +52,10 @@ flowchart LR
 
 ## 历史内容
 
+- [2027-01-01 AI 日报（Grok 5 Beta；River-1-Base）](daily/2027-01/2027-01-01.md) · [English](en/daily/2027-01/2027-01-01.md)
+- [2026-12 月报](monthly/2026-12.md) · [English](en/monthly/2026-12.md)
+- [2026-Q4 季报](quarterly/2026-Q4.md) · [English](en/quarterly/2026-Q4.md)
+- [2026 年度档案复盘（资料受限）](yearly/2026.md) · [English](en/yearly/2026.md)
 - [2026-12-31 AI 日报（Qwen、SeedWorld、Gemini 安全）](daily/2026-12/2026-12-31.md) · [English](en/daily/2026-12/2026-12-31.md)
 - [2026-12-30 AI 日报（Claude Desktop 测试撤回）](daily/2026-12/2026-12-30.md) · [English](en/daily/2026-12/2026-12-30.md)
 - [2026-12-29 AI 日报（MAGI-2 权重；Gemini 安全限制）](daily/2026-12/2026-12-29.md) · [English](en/daily/2026-12/2026-12-29.md)

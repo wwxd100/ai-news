@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Annual Archive Review · 2026 (limited evidence)</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --bg:#fff; --muted:#656d76; --line:#d0d7de; --code:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --bg:#0d1117; --muted:#8d96a0; --line:#30363d; --code:#161b22; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 80px; }
+  h1,h2,h3 { line-height:1.3; } h1,h2 { border-bottom:1px solid var(--line); padding-bottom:.3em; }
+  a { color:#0969da; } blockquote { margin:0; padding:0 1em; color:var(--muted); border-left:4px solid var(--line); }
+  code { background:var(--code); padding:.15em .4em; border-radius:6px; font-size:.9em; }
+  pre { background:var(--code); padding:16px; border-radius:8px; overflow:auto; } pre code { padding:0; }
+  table { border-collapse:collapse; display:block; overflow:auto; }
+  th,td { border:1px solid var(--line); padding:6px 12px; }
+  .language-switch { max-width:960px; margin:0 auto; padding:16px 24px 0; text-align:right; }
+  .language-switch a { margin-left:12px; }
+  .language-switch [aria-current="page"] { color:var(--fg); font-weight:600; text-decoration:none; }
+  .mermaid { display:flex; justify-content:center; margin:24px 0; padding:16px; border:1px solid var(--line); border-radius:12px; overflow:auto; }
+  .mermaid-error { color:#cf222e; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<nav class="language-switch" aria-label="Language / 语言"><a href="../../yearly/2026.html" lang="zh-CN">中文</a><a href="2026.html" lang="en" aria-current="page">English</a></nav>
+<main id="content"></main>
+<script type="module">
+import { marked } from "https://cdn.jsdelivr.net/npm/marked@12/lib/marked.esm.js";
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const source = "# AI Annual Archive Review · 2026 (limited evidence)\n\n[English (current)](2026.md) · [中文](../../yearly/2026.md)\n\n- **Calendar year:** January 1–December 31, 2026; compiled January 1, 2027. **This repository has daily reports only from September 8 onward, with no systematic January–August daily archive.** This review covers the archived window, not the whole global AI industry in 2026. [September review (Chinese only)](../../monthly/2026-09.md) · [Q3 summary (Chinese only)](../../quarterly/2026-Q3.md) · [Q4 review](../quarterly/2026-Q4.md).\n\n## Supported year-end conclusions\n\n1. **Agents moved from answers to executable tasks, shifting acceptance toward permissions and outcomes.** The September window recorded connectors and persistent tasks; Q4 added files, tools, live interaction and audits. Independent completion rates, human intervention and net benefits still lack a shared measure. [September (Chinese only)](../../monthly/2026-09.md) · [Q4](../quarterly/2026-Q4.md).\n2. **Model supply forms mattered more to product choices than one “best model.”** Weights, APIs, invited beta, base models, commercial licenses and actual hardware cost diverged. Year-end [Grok 5 and River-1-Base](../daily/2027-01/2027-01-01.md) illustrate restricted access versus open weights. [Q4](../quarterly/2026-Q4.md).\n3. **Multimodal and AI gaming reached creation workflows and limited play experiments.** Editable audio/video/3D assets, code-generated games, video restyling and world-model previews produced artifacts, but demos do not prove long-run consistency, retention or cost per minute. [October](../monthly/2026-10.md) · [December](../monthly/2026-12.md).\n4. **Research, safety and business returns require evidence by type.** Formal mathematical artifacts, wet-lab experiments, vendor benchmarks, external assessments, incidents, financing and compute notices need different verification. One cannot substitute for another. [November](../monthly/2026-11.md) · [December](../monthly/2026-12.md).\n\n```mermaid\nflowchart LR\n  A[\"Archived 2026 releases\"] --> B[\"Delivery and access\"]\n  B --> C[\"Independent tasks and sustained use\"]\n  D[\"Missing months and counterevidence\"] --> C\n  C --> E[\"2027 watchlist\"]\n```\n\n## Corrected and unproven judgments\n\n- **Editorial corrections:** The October archive initially missed Odyssey-3 and overstated the Disney–Character.AI relationship; the [October review](../monthly/2026-10.md) corrected both. November's undercounted subscription usage allowance was corrected and should not be described as an API price increase. [November review](../monthly/2026-11.md).\n- **Still unproven:** “Open weights mean open source or cheap deployment,” “one video or coded game means a mature world model,” “a safety pledge means independent safety,” and “adoption, funding or announced compute means net returns.” Insufficient evidence does not prove the opposite claims.\n\n## 2027 signals\n\n1. Completion, intervention and total cost for models and agents under matched tasks and budgets.\n2. World-model session length, state consistency, latency, rights and player retention.\n3. Rework, rights, real production time and finished quality of editable media assets.\n4. Independent audits and remediation proof for incidents; replication for research results.\n\n## Method limits\n\nOnly September–December have daily archive material; September is incomplete, October–November have gaps and catch-ups, and December's daily series includes short editions. **No full-year industry counts, regional shares, growth rates or investment returns can be inferred.** A complete annual review would require a separate January–August primary-source backfill.\n";
+const root = document.getElementById("content");
+root.innerHTML = marked.parse(source);
+root.querySelectorAll("pre > code.language-mermaid").forEach((code) => {
+  const div = document.createElement("div");
+  div.className = "mermaid";
+  div.textContent = code.textContent;
+  code.parentElement.replaceWith(div);
+});
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "strict" });
+for (const el of root.querySelectorAll(".mermaid")) {
+  try { await mermaid.run({ nodes: [el] }); }
+  catch (e) { el.classList.add("mermaid-error"); el.textContent = "Mermaid syntax error: " + e.message; }
+}
+document.body.dataset.rendered = "true";
+</script>
+</body>
+</html>

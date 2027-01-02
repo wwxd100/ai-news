@@ -2,7 +2,7 @@
 <h1>AI News</h1>
 <p>Source-verified global AI industry briefings for product decisions and editorial planning<br>with investment monitoring and technical context as additional lenses</p>
 <p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
-<p><a href="en/daily/2026-12/2026-12-31.md">Read the latest brief</a> · <a href="en/monthly/2026-11.md">Read November</a> · <a href="en/weekly/2026-W52.md">Read W52</a> · <a href="en/INDEX.md">Browse the archive</a></p>
+<p><a href="en/daily/2027-01/2027-01-01.md">Read the latest brief</a> · <a href="en/monthly/2026-12.md">December review</a> · <a href="en/quarterly/2026-Q4.md">Q4 review</a> · <a href="en/yearly/2026.md">2026 review</a> · <a href="en/INDEX.md">Browse the archive</a></p>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 ## Current key trends
 
-**Latest edition:** [December 31](en/daily/2026-12/2026-12-31.md) covers Qwen image and audio services, SeedWorld and the Gemini test-environment breach. Vendor performance and final breach scope need independent checks.
+**Latest edition:** [January 1](en/daily/2027-01/2027-01-01.md) covers Grok 5 Beta and River-1-Base. The [December](en/monthly/2026-12.md), [Q4](en/quarterly/2026-Q4.md) and [limited-archive 2026](en/yearly/2026.md) reviews are now available.
 
 1. **Policy boundaries now affect model supply chains, not only app access.** The [US Federal Register's DeepSeek order](en/daily/2026-10/2026-10-21.md) applies to federal civilian procurement and IT systems, including specified third-party implementations; it is not a universal US private-use ban. Check the July signature and October publication timeline.
 2. **Model competition is shifting from announcements to cost per completed task.** [GPT-6.1 Terra](en/daily/2026-10/2026-10-27.md) adds a lower-priced visual/computer-use option, but its strong benchmark figures are vendor-reported. [MiniMax M3.1 Flash weights](en/daily/2026-10/2026-10-24.md) are downloadable under a community license requiring attribution and authorization above $20 million annual revenue. Compare licenses, hardware, quality, retries, and end-to-end cost.
@@ -41,6 +41,8 @@ Daily coverage spans large language models (LLMs), multimodal and world models, 
 
 26. **Controllable creation and model security now need separate acceptance gates.** [Qwen image/audio services, SeedWorld and the Gemini test-environment incident](en/daily/2026-12/2026-12-31.md) span listed APIs, invited world-model preview and disclosed code exfiltration. Test editing quality, live latency and playable persistence; keep code, weights and user data distinct.
 
+27. **Restricted beta and large base-model weights are different product inputs.** [Grok 5 Beta and River-1-Base](en/daily/2027-01/2027-01-01.md) add a selective frontier-model test and an inspectable pretrained checkpoint. Compare access, license, post-training needs and complete-task cost before selection.
+
 ```mermaid
 flowchart LR
   A["Model, tool and policy changes"] --> B["Task quality and scope"]
@@ -50,6 +52,10 @@ flowchart LR
 
 ## Historical content
 
+- [2027-01-01 AI Daily Brief (Grok 5 Beta; River-1-Base)](en/daily/2027-01/2027-01-01.md) · [中文](daily/2027-01/2027-01-01.md)
+- [2026-12 Monthly Review](en/monthly/2026-12.md) · [中文](monthly/2026-12.md)
+- [2026-Q4 Quarterly Review](en/quarterly/2026-Q4.md) · [中文](quarterly/2026-Q4.md)
+- [2026 Annual Archive Review (limited evidence)](en/yearly/2026.md) · [中文](yearly/2026.md)
 - [2026-12-31 AI Daily Brief (Qwen, SeedWorld, Gemini security)](en/daily/2026-12/2026-12-31.md) · [中文](daily/2026-12/2026-12-31.md)
 - [2026-12-30 AI Daily Brief (Claude Desktop test reversal)](en/daily/2026-12/2026-12-30.md) · [中文](daily/2026-12/2026-12-30.md)
 - [2026-12-29 AI Daily Brief (MAGI-2 weights; Gemini safeguards)](en/daily/2026-12/2026-12-29.md) · [中文](daily/2026-12/2026-12-29.md)
